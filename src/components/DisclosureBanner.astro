@@ -1,0 +1,21 @@
+---
+import { withBase } from '../utils/paths';
+---
+
+<aside
+  aria-label="Pemberitahuan affiliate"
+  class="bg-surface border-b border-line text-muted"
+>
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 text-sm leading-relaxed">
+    <p>
+      Sebagai Affiliate Shopee, kami mendapat komisi dari pembelian melalui link di situs ini tanpa
+      biaya tambahan untukmu.{' '}
+      <a
+        href={withBase('/disclosure')}
+        class="underline font-medium text-ink hover:text-muted whitespace-nowrap"
+      >
+        Pelajari selengkapnya
+      </a>
+    </p>
+  </div>
+</aside>

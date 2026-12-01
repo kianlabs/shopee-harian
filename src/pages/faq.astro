@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+
+const faqs = [
+  {
+    question: 'Bagaimana cara membeli produk yang ada di Shopee Harian?',
+    answer:
+      'Pilih lookbook atau produk yang kamu suka, lalu klik tombol oranye "Cek Harga di Shopee". Kamu akan diarahkan ke halaman resmi produk tersebut di Shopee Indonesia (terbuka di tab baru) untuk memilih ukuran, warna, dan menyelesaikan pembayaran langsung di Shopee.',
+  },
+  {
+    question: 'Apakah Shopee Harian menjual barang secara langsung?',
+    answer:
+      'Tidak. Shopee Harian adalah editorial lookbook dan situs kurasi affiliate, bukan toko online. Seluruh transaksi, pembayaran, pengiriman, dan layanan purnajual dilakukan langsung antara kamu dan penjual melalui platform Shopee.',
+  },
+  {
+    question: 'Apakah harga di Shopee Harian sama dengan harga di aplikasi Shopee?',
+    answer:
+      'Harga yang kami tampilkan merujuk pada harga di Shopee saat kurasi dilakukan. Namun, karena penjual sering mengadakan flash sale, voucher toko, atau penyesuaian harga, selalu periksa harga akhir di halaman produk Shopee saat kamu membuka tautannya.',
+  },
+  {
+    question: 'Apakah ada biaya tambahan jika membeli lewat tautan Shopee Harian?',
+    answer:
+      'Tidak ada biaya tambahan sama sekali. Harga yang kamu bayar sama persis dengan harga normal di Shopee, dan semua voucher Shopee milikmu tetap bisa digunakan seperti biasa.',
+  },
+  {
+    question: 'Bagaimana cara mengajukan komplain, retur, atau garansi jika barang tidak sesuai?',
+    answer:
+      'Karena pembelian dilakukan di Shopee, seluruh proses komplain, pengembalian barang/dana (retur), maupun klaim garansi dapat diajukan langsung melalui fitur Pusat Resolusi atau menu Pesanan Saya di aplikasi Shopee sebelum masa Garansi Shopee berakhir.',
+  },
+  {
+    question: 'Apa arti label "AI modified" pada beberapa foto lookbook?',
+    answer:
+      'Label "AI modified" menandakan bahwa foto lookbook try-on tersebut dibuat atau disesuaikan menggunakan bantuan teknologi AI untuk memperlihatkan gambaran padu padan outfit. Untuk melihat detail asli jahitan, warna kain, dan foto ulasan pembeli, silakan cek langsung di halaman produk Shopee.',
+  },
+  {
+    question: 'Bagaimana cara menyimpan inspirasi outfit agar mudah dicari lagi?',
+    answer:
+      'Kamu bisa mengklik tombol merah "Save" yang muncul di sudut foto untuk menyimpannya langsung ke board Pinterest pribadimu, atau ikuti akun Pinterest resmi kami di @215kyan.',
+  },
+];
+---
+
+<BaseLayout
+  title="FAQ — Pertanyaan Umum | Shopee Harian"
+  description="Jawaban atas pertanyaan umum seputar cara membeli produk, keakuratan harga Shopee, retur/garansi, dan program affiliate di Shopee Harian."
+>
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'FAQ' }]} />
+
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight mb-3">
+      Pertanyaan Umum (FAQ)
+    </h1>
+    <p class="text-base text-muted leading-relaxed mb-8">
+      Semua hal yang perlu kamu ketahui sebelum menggunakan lookbook Shopee Harian dan berbelanja di
+      Shopee.
+    </p>
+
+    <div class="divide-y divide-line border-y border-line">
+      {
+        faqs.map((faq) => (
+          <section class="py-6">
+            <h2 class="text-lg font-bold text-ink mb-2">{faq.question}</h2>
+            <p class="text-base text-muted leading-relaxed">{faq.answer}</p>
+          </section>
+        ))
+      }
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,107 @@
+---
+import { CATEGORIES } from '../data/categories';
+import { withBase } from '../utils/paths';
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-line bg-white mt-16">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <a
+          href={withBase('/')}
+          class="inline-block uppercase tracking-[0.14em] text-base font-extrabold text-ink mb-3"
+        >
+          Shopee Harian
+        </a>
+        <p class="text-sm text-muted leading-relaxed max-w-sm">
+          Editorial lookbook Shop the Look untuk inspirasi outfit perempuan Indonesia. Kami
+          mengkurasi padu padan pakaian dan tas dari toko Shopee terpercaya. Situs ini bukan toko
+          online.
+        </p>
+        <p class="mt-4 text-sm text-muted">
+          Pinterest resmi:{' '}
+          <a
+            href="https://www.pinterest.com/215kyan/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-medium text-ink underline hover:text-muted"
+          >
+            @215kyan
+          </a>
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-ink mb-3">Kategori Outfit</h2>
+        <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
+          {
+            CATEGORIES.map((category) => (
+              <li>
+                <a
+                  href={withBase(`/kategori/${category.slug}`)}
+                  class="inline-flex items-center min-h-[44px] sm:min-h-[36px] text-muted hover:text-ink"
+                >
+                  {category.shortName}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-ink mb-3">Informasi</h2>
+        <ul class="space-y-1 text-sm">
+          <li>
+            <a
+              href={withBase('/about')}
+              class="inline-flex items-center min-h-[44px] sm:min-h-[36px] text-muted hover:text-ink"
+            >
+              Tentang Shopee Harian
+            </a>
+          </li>
+          <li>
+            <a
+              href={withBase('/disclosure')}
+              class="inline-flex items-center min-h-[44px] sm:min-h-[36px] text-muted hover:text-ink"
+            >
+              Disclosure Affiliate
+            </a>
+          </li>
+          <li>
+            <a
+              href={withBase('/privacy')}
+              class="inline-flex items-center min-h-[44px] sm:min-h-[36px] text-muted hover:text-ink"
+            >
+              Kebijakan Privasi
+            </a>
+          </li>
+          <li>
+            <a
+              href={withBase('/faq')}
+              class="inline-flex items-center min-h-[44px] sm:min-h-[36px] text-muted hover:text-ink"
+            >
+              FAQ (Pertanyaan Umum)
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.pinterest.com/215kyan/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center min-h-[44px] sm:min-h-[36px] text-muted hover:text-ink"
+            >
+              Pinterest @215kyan
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-line mt-10 pt-6 flex flex-col sm:flex-row justify-between gap-2 text-sm text-muted">
+      <p>&copy; {year} Shopee Harian (kianlabs.github.io/shopee-harian). Seluruh hak cipta dilindungi.</p>
+      <p>Harga dan ketersediaan produk mengikuti halaman resmi Shopee Indonesia.</p>
+    </div>
+  </div>
+</footer>

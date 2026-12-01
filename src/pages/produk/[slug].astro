@@ -1,0 +1,214 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BuyButton from '../../components/BuyButton.astro';
+import PinterestSaveButton from '../../components/PinterestSaveButton.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import {
+  PRODUCTS,
+  formatRupiah,
+  getRelatedProducts,
+  type Product,
+} from '../../data/products';
+import { getCategoryBySlug } from '../../data/categories';
+import { toAbsoluteUrl, withBase } from '../../utils/paths';
+
+export function getStaticPaths() {
+  return PRODUCTS.map((product) => ({
+    params: { slug: product.id },
+    props: { product },
+  }));
+}
+
+interface Props {
+  product: Product;
+}
+
+const { product } = Astro.props;
+const category = getCategoryBySlug(product.category);
+const relatedProducts = getRelatedProducts(product, 4);
+
+const fullImageUrl = toAbsoluteUrl(product.image, Astro.site);
+
+const productDescription =
+  product.description ??
+  `${product.name} pilihan Shopee Harian dengan rating ${product.rating.toFixed(1)} di Shopee Indonesia. Cek detail ukuran, warna, dan harga terbaru langsung di Shopee.`;
+
+const metaDescription =
+  `${product.name} — harga ${formatRupiah(product.price)}, rating ${product.rating.toFixed(1)}/5 di Shopee. Cek stok dan promo terbaru di Shopee Harian.`.slice(
+    0,
+    158
+  );
+
+const productJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.name,
+  image: [fullImageUrl],
+  description: productDescription,
+  brand: {
+    '@type': 'Brand',
+    name: product.shopName ?? 'Shopee Indonesia',
+  },
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: product.rating,
+    bestRating: 5,
+    worstRating: 1,
+    ratingCount: 100,
+  },
+  offers: {
+    '@type': 'Offer',
+    url: product.affiliateLink,
+    priceCurrency: 'IDR',
+    price: product.price,
+    availability: 'https://schema.org/InStock',
+  },
+};
+---
+
+<BaseLayout
+  title={`${product.name} — Cek Harga di Shopee | Shopee Harian`}
+  description={metaDescription}
+  ogImage={product.image}
+  jsonLd={productJsonLd}
+>
+  <article class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <Breadcrumbs
+      items={[
+        { label: 'Home', href: '/' },
+        {
+          label: category?.shortName ?? product.category,
+          href: `/kategori/${product.category}`,
+        },
+        { label: product.name },
+      ]}
+    />
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-start">
+      <div class="md:col-span-5">
+        <div class="relative group aspect-[2/3] w-full max-w-md mx-auto md:max-w-none bg-surface border border-line rounded overflow-hidden">
+          <img
+            src={withBase(product.image)}
+            alt={`Foto produk ${product.name} — Shopee Harian`}
+            width="1000"
+            height="1500"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            class="w-full h-full object-cover"
+          />
+          {
+            product.isAiModified && (
+              <span class="absolute bottom-3 left-3 z-10 bg-ink/85 text-white text-xs font-medium px-2.5 py-1 rounded">
+                AI modified
+              </span>
+            )
+          }
+          <PinterestSaveButton
+            mediaPath={product.image}
+            description={`${product.name} — ${formatRupiah(product.price)} di Shopee`}
+            pagePath={`/produk/${product.id}`}
+          />
+        </div>
+      </div>
+
+      <div class="md:col-span-7">
+        <a
+          href={withBase(`/kategori/${product.category}`)}
+          class="inline-block text-xs font-semibold uppercase tracking-wider text-muted hover:text-ink mb-2"
+        >
+          {category?.name ?? product.category}
+        </a>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold text-ink tracking-tight leading-tight mb-4">
+          {product.name}
+        </h1>
+
+        <div class="flex flex-wrap items-baseline gap-3 mb-4">
+          <span class="text-2xl sm:text-3xl font-extrabold text-ink">
+            {formatRupiah(product.price)}
+          </span>
+          {
+            product.originalPrice && product.originalPrice > product.price && (
+              <span class="text-base text-muted line-through">
+                {formatRupiah(product.originalPrice)}
+              </span>
+            )
+          }
+        </div>
+
+        <dl class="grid grid-cols-1 sm:grid-cols-3 gap-3 py-4 border-y border-line mb-6 text-sm">
+          <div>
+            <dt class="text-muted">Rating Shopee</dt>
+            <dd class="font-bold text-ink inline-flex items-center gap-1 mt-0.5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+                class="text-ink"
+              >
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <span>{product.rating.toFixed(1)} / 5.0</span>
+            </dd>
+          </div>
+          {
+            product.soldCount && (
+              <div>
+                <dt class="text-muted">Penjualan</dt>
+                <dd class="font-bold text-ink mt-0.5">{product.soldCount}</dd>
+              </div>
+            )
+          }
+          {
+            product.shopName && (
+              <div>
+                <dt class="text-muted">Toko Shopee</dt>
+                <dd class="font-bold text-ink mt-0.5">{product.shopName}</dd>
+              </div>
+            )
+          }
+        </dl>
+
+        <div class="mb-6 max-w-md">
+          <BuyButton href={product.affiliateLink} size="lg" />
+          <p class="text-xs text-muted mt-2">
+            Terbuka di tab baru langsung ke halaman resmi Shopee Indonesia. Harga dapat berubah
+            mengikuti promo toko.
+          </p>
+        </div>
+
+        <section class="mb-6">
+          <h2 class="text-lg font-bold text-ink mb-2">Deskripsi Singkat</h2>
+          <p class="text-base text-muted leading-relaxed">{productDescription}</p>
+        </section>
+
+        <p class="p-4 rounded bg-surface border border-line text-sm text-muted leading-relaxed">
+          <strong>Disclosure Affiliate:</strong> Shopee Harian tidak menjual produk secara langsung.
+          Jika kamu membeli melalui tombol di atas, kami menerima komisi affiliate dari Shopee tanpa
+          tambahan biaya apa pun untukmu.{' '}
+          <a href={withBase('/disclosure')} class="underline text-ink font-medium">
+            Selengkapnya
+          </a>
+        </p>
+      </div>
+    </div>
+
+    {
+      relatedProducts.length > 0 && (
+        <section class="mt-14 pt-10 border-t border-line">
+          <h2 class="text-2xl font-bold text-ink tracking-tight mb-6">Produk Terkait</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {relatedProducts.map((related) => (
+              <ProductCard product={related} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </article>
+</BaseLayout>

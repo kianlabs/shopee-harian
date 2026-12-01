@@ -1,0 +1,84 @@
+---
+import type { Product } from '../data/products';
+import { formatRupiah } from '../data/products';
+import { withBase } from '../utils/paths';
+import BuyButton from './BuyButton.astro';
+import PinterestSaveButton from './PinterestSaveButton.astro';
+
+interface Props {
+  product: Product;
+}
+
+const { product } = Astro.props;
+const productPath = `/produk/${product.id}`;
+const productUrl = withBase(productPath);
+---
+
+<article class="flex flex-col bg-white border border-line rounded overflow-hidden">
+  <div class="relative group aspect-[2/3] w-full bg-surface overflow-hidden border-b border-line">
+    <a href={productUrl} class="block w-full h-full">
+      <img
+        src={withBase(product.image)}
+        alt={`Foto produk ${product.name} pilihan Shopee Harian`}
+        width="1000"
+        height="1500"
+        loading="lazy"
+        decoding="async"
+        class="w-full h-full object-cover"
+      />
+    </a>
+    {
+      product.isAiModified && (
+        <span class="absolute bottom-2.5 left-2.5 z-10 bg-ink/85 text-white text-xs font-medium px-2 py-1 rounded">
+          AI modified
+        </span>
+      )
+    }
+    <PinterestSaveButton
+      mediaPath={product.image}
+      description={`${product.name} — ${formatRupiah(product.price)} di Shopee`}
+      pagePath={productPath}
+    />
+  </div>
+
+  <div class="p-4 flex flex-col flex-1">
+    <h3 class="text-base font-semibold text-ink leading-snug mb-2">
+      <a href={productUrl} class="hover:underline">
+        {product.name}
+      </a>
+    </h3>
+
+    <div class="flex flex-wrap items-baseline gap-2 mb-2">
+      <span class="text-lg font-bold text-ink">{formatRupiah(product.price)}</span>
+      {
+        product.originalPrice && product.originalPrice > product.price && (
+          <span class="text-sm text-muted line-through">
+            {formatRupiah(product.originalPrice)}
+          </span>
+        )
+      }
+    </div>
+
+    <div class="flex items-center gap-2 text-sm text-muted mb-4">
+      <span class="inline-flex items-center gap-1 font-medium text-ink">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+          class="text-ink"
+        >
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+        </svg>
+        <span>{product.rating.toFixed(1)}</span>
+      </span>
+      {product.soldCount && <span>&middot; {product.soldCount}</span>}
+    </div>
+
+    <div class="mt-auto">
+      <BuyButton href={product.affiliateLink} />
+    </div>
+  </div>
+</article>

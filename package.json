@@ -1,0 +1,18 @@
+{
+  "name": "shopee-harian",
+  "version": "1.0.0",
+  "description": "Editorial Lookbook Shop the Look untuk inspirasi outfit harian wanita Indonesia dengan link affiliate Shopee terverifikasi.",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/tailwind": "^6.0.2",
+    "astro": "^7.4.13",
+    "tailwindcss": "^3.4.19"
+  }
+}

@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import OutfitCard from '../../components/OutfitCard.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import { CATEGORIES, type CategoryMeta } from '../../data/categories';
+import { getOutfitsByCategory } from '../../data/outfits';
+import { getProductsByCategory } from '../../data/products';
+import { toAbsoluteUrl, withBase } from '../../utils/paths';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((category) => ({
+    params: { slug: category.slug },
+    props: { category },
+  }));
+}
+
+interface Props {
+  category: CategoryMeta;
+}
+
+const { category } = Astro.props;
+const outfits = getOutfitsByCategory(category.slug);
+const products = getProductsByCategory(category.slug);
+
+const itemListJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: category.name,
+  description: category.seoDescription,
+  url: toAbsoluteUrl(`/kategori/${category.slug}`, Astro.site),
+  numberOfItems: products.length + outfits.length,
+  itemListElement: [
+    ...outfits.map((outfit, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: outfit.title,
+      url: toAbsoluteUrl(`/outfit/${outfit.slug}`, Astro.site),
+    })),
+    ...products.map((product, index) => ({
+      '@type': 'ListItem',
+      position: outfits.length + index + 1,
+      name: product.name,
+      url: toAbsoluteUrl(`/produk/${product.id}`, Astro.site),
+    })),
+  ],
+};
+---
+
+<BaseLayout
+  title={`${category.seoTitle} | Shopee Harian`}
+  description={category.seoDescription}
+  ogImage={category.image}
+  jsonLd={itemListJsonLd}
+>
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <Breadcrumbs
+      items={[
+        { label: 'Home', href: '/' },
+        { label: 'Kategori', href: '/#kategori' },
+        { label: category.name },
+      ]}
+    />
+
+    <header class="max-w-3xl mb-10">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight mb-3">
+        {category.name}
+      </h1>
+      <p class="text-base text-muted leading-relaxed">{category.intro}</p>
+    </header>
+
+    {
+      outfits.length > 0 && (
+        <section class="mb-12">
+          <h2 class="text-xl sm:text-2xl font-bold text-ink mb-6">
+            Inspirasi Outfit {category.shortName}
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {outfits.map((outfit) => (
+              <OutfitCard outfit={outfit} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      products.length > 0 && (
+        <section class="mb-12">
+          <h2 class="text-xl sm:text-2xl font-bold text-ink mb-6">
+            Produk Pilihan {category.shortName}
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {products.map((product) => (
+              <ProductCard product={product} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
+      outfits.length === 0 && products.length === 0 && (
+        <section class="border border-line rounded bg-surface p-6 sm:p-8 max-w-2xl">
+          <h2 class="text-xl font-bold text-ink mb-2">
+            Kurasi {category.shortName} Sedang Disiapkan
+          </h2>
+          <p class="text-base text-muted leading-relaxed mb-5">
+            Tim kurasi Shopee Harian hanya menampilkan produk dengan harga, rating, dan toko Shopee
+            yang sudah diverifikasi. Koleksi untuk kategori {category.name} akan segera ditambahkan.
+          </p>
+          <a
+            href={withBase('/#outfit-terbaru')}
+            class="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded bg-ink text-white font-semibold text-base hover:bg-neutral-800 transition-colors"
+          >
+            Lihat Outfit Lainnya
+          </a>
+        </section>
+      )
+    }
+  </div>
+</BaseLayout>

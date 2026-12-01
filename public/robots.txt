@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kianlabs.github.io/shopee-harian/sitemap-index.xml

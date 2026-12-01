@@ -1,0 +1,164 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import OutfitCard from '../components/OutfitCard.astro';
+import ProductCard from '../components/ProductCard.astro';
+import PinterestSaveButton from '../components/PinterestSaveButton.astro';
+import { CATEGORIES } from '../data/categories';
+import { OUTFITS } from '../data/outfits';
+import { getBestSellerProducts } from '../data/products';
+import { withBase } from '../utils/paths';
+
+const heroOutfit = OUTFITS[0];
+const latestOutfits = OUTFITS.slice(0, 8);
+const bestSellers = getBestSellerProducts(6);
+---
+
+<BaseLayout
+  title="Shopee Harian — Inspirasi Outfit Harian & Lookbook Shop the Look"
+  description="Editorial lookbook Shop the Look untuk inspirasi outfit wanita Indonesia. Temukan gamis kondangan, atasan casual, blouse kantor, dan tas pilihan di Shopee."
+  ogImage={heroOutfit.heroImage}
+>
+  <section class="border-b border-line bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-6 lg:col-span-5 order-1 md:order-2">
+          <div class="relative group aspect-[2/3] w-full max-w-md mx-auto bg-surface border border-line rounded overflow-hidden">
+            <a href={withBase(`/outfit/${heroOutfit.slug}`)} class="block w-full h-full">
+              <img
+                src={withBase(heroOutfit.heroImage)}
+                alt={`Hero lookbook ${heroOutfit.title} — Shopee Harian`}
+                width="1000"
+                height="1500"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+                class="w-full h-full object-cover"
+              />
+            </a>
+            {
+              heroOutfit.isAiModified && (
+                <span class="absolute bottom-2.5 left-2.5 z-10 bg-ink/85 text-white text-xs font-medium px-2 py-1 rounded">
+                  AI modified
+                </span>
+              )
+            }
+            <PinterestSaveButton
+              mediaPath={heroOutfit.heroImage}
+              description={`${heroOutfit.title} — Inspirasi Outfit Shopee Harian`}
+              pagePath={`/outfit/${heroOutfit.slug}`}
+            />
+          </div>
+        </div>
+
+        <div class="md:col-span-6 lg:col-span-7 order-2 md:order-1">
+          <p class="text-xs font-bold uppercase tracking-[0.16em] text-muted mb-3">
+            Editorial Lookbook &middot; Shop the Look
+          </p>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ink tracking-tight leading-tight mb-4">
+            Inspirasi Outfit Harian, Langsung Cek Harga di Shopee
+          </h1>
+          <p class="text-base sm:text-lg text-muted leading-relaxed mb-6 max-w-xl">
+            Kurasi padu padan outfit wanita Indonesia untuk kondangan, kerja, kuliah, dan aktivitas
+            harian. Klik item yang kamu suka untuk melihat harga terbaru langsung di Shopee.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="#outfit-terbaru"
+              class="inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded bg-ink text-white font-semibold text-base hover:bg-neutral-800 transition-colors"
+            >
+              Lihat Outfit Terbaru
+            </a>
+            <a
+              href="#kategori"
+              class="inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded border border-ink text-ink font-semibold text-base hover:bg-surface transition-colors"
+            >
+              Jelajahi Kategori
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kategori" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Kategori Outfit</h2>
+      <p class="text-base text-muted mt-1">
+        Pilih kategori busana dan aksesori sesuai kebutuhan acaramu.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 gap-4 sm:gap-6">
+      {
+        CATEGORIES.map((category) => (
+          <a
+            href={withBase(`/kategori/${category.slug}`)}
+            class="group block bg-white border border-line rounded overflow-hidden hover:border-ink transition-colors"
+          >
+            <div class="aspect-[2/3] w-full bg-surface overflow-hidden border-b border-line">
+              <img
+                src={withBase(category.image)}
+                alt={`Kategori ${category.name} — Shopee Harian`}
+                width="1000"
+                height="1500"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-3.5 sm:p-4">
+              <h3 class="text-base font-bold text-ink group-hover:underline leading-snug">
+                {category.name}
+              </h3>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section id="outfit-terbaru" class="border-t border-line bg-surface">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Outfit Terbaru</h2>
+        <p class="text-base text-muted mt-1">
+          Padu padan siap pakai lengkap dengan tautan langsung ke produk Shopee.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {latestOutfits.map((outfit) => <OutfitCard outfit={outfit} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Produk Terlaris</h2>
+      <p class="text-base text-muted mt-1">
+        Item fashion pilihan dengan rating tinggi dari toko Shopee terverifikasi.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {bestSellers.map((product) => <ProductCard product={product} />)}
+    </div>
+  </section>
+
+  <section class="border-t border-line bg-surface">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-16 text-left sm:text-center">
+      <h2 class="text-2xl font-bold text-ink tracking-tight mb-3">Tentang Shopee Harian</h2>
+      <p class="text-base text-muted leading-relaxed mb-6">
+        Shopee Harian (@shopee_harian) adalah lookbook inspirasi outfit harian untuk perempuan
+        Indonesia. Kami membantu kamu menemukan padu padan gamis, blouse, cardigan, hingga tas yang
+        rapi dan nyaman, lalu menghubungkanmu langsung ke halaman produk resmi di Shopee.
+      </p>
+      <a
+        href={withBase('/about')}
+        class="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded border border-ink text-ink font-semibold text-base hover:bg-ink hover:text-white transition-colors"
+      >
+        Baca Selengkapnya
+      </a>
+    </div>
+  </section>
+</BaseLayout>

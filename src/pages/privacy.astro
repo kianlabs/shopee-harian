@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+
+<BaseLayout
+  title="Kebijakan Privasi | Shopee Harian"
+  description="Kebijakan privasi Shopee Harian mengenai data pengunjung, penggunaan cookie, dan tautan pihak ketiga ke Shopee dan Pinterest."
+>
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Kebijakan Privasi' }]} />
+
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight mb-2">
+      Kebijakan Privasi
+    </h1>
+    <p class="text-sm text-muted mb-8">Terakhir diperbarui: 1 Desember 2026</p>
+
+    <div class="space-y-5 text-base text-muted leading-relaxed">
+      <p>
+        Privasi pengunjung sangat penting bagi kami di <strong class="text-ink">Shopee Harian</strong>{' '}
+        (<code>kianlabs.github.io/shopee-harian</code>). Dokumen ini menjelaskan informasi apa saja yang mungkin
+        dikumpulkan saat kamu mengunjungi situs ini serta bagaimana tautan pihak ketiga bekerja.
+      </p>
+
+      <h2 class="text-xl font-bold text-ink pt-3">1. Data yang Kami Kumpulkan</h2>
+      <p>
+        Shopee Harian adalah situs statis tanpa fitur pendaftaran akun, login, keranjang belanja,
+        atau formulir pembayaran. Kami tidak meminta atau menyimpan data pribadi seperti nama
+        lengkap, alamat rumah, nomor telepon, maupun informasi kartu pembayaran.
+      </p>
+
+      <h2 class="text-xl font-bold text-ink pt-3">2. Cookie &amp; Tautan Affiliate Shopee</h2>
+      <p>
+        Saat kamu mengklik tombol <strong class="text-ink">Cek Harga di Shopee</strong>, kamu akan
+        diarahkan ke situs atau aplikasi resmi Shopee Indonesia melalui tautan affiliate. Shopee
+        dapat menempatkan cookie di perangkatmu sesuai kebijakan privasi Shopee untuk mencatat
+        rujukan affiliate dan memproses transaksimu.
+      </p>
+
+      <h2 class="text-xl font-bold text-ink pt-3">3. Layanan Pihak Ketiga</h2>
+      <p>
+        Situs ini memuat tautan keluar ke pihak ketiga, termasuk Shopee Indonesia dan Pinterest
+        (misalnya melalui tombol <em>Save</em> ke Pinterest). Kami tidak memiliki kendali atas
+        konten, cookie, maupun kebijakan privasi situs pihak ketiga tersebut. Kami menyarankan kamu
+        membaca kebijakan privasi masing-masing platform sebelum bertransaksi.
+      </p>
+
+      <h2 class="text-xl font-bold text-ink pt-3">4. Log Server &amp; Hosting</h2>
+      <p>
+        Situs ini di-host sebagai halaman statis melalui GitHub Pages. Penyedia infrastruktur
+        hosting dapat mencatat data teknis standar seperti alamat IP, jenis peramban, dan waktu
+        akses untuk tujuan keamanan serta keandalan layanan.
+      </p>
+
+      <h2 class="text-xl font-bold text-ink pt-3">5. Perubahan Kebijakan</h2>
+      <p>
+        Kebijakan privasi ini dapat diperbarui sewaktu-waktu apabila ada perubahan layanan atau
+        ketentuan hukum yang berlaku. Tanggal pembaruan terbaru selalu ditampilkan di bagian atas
+        halaman ini.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

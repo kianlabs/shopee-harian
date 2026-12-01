@@ -1,0 +1,57 @@
+---
+import { withBase } from '../utils/paths';
+
+export interface BreadcrumbItem {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  items: BreadcrumbItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav aria-label="Breadcrumb" class="mb-6">
+  <ol class="flex flex-wrap items-center gap-1.5 text-sm text-muted">
+    {
+      items.map((item, index) => {
+        const isLast = index === items.length - 1;
+        return (
+          <li class="inline-flex items-center gap-1.5">
+            {index > 0 && (
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                class="text-muted shrink-0"
+              >
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            )}
+            {isLast || !item.href ? (
+              <span aria-current="page" class="text-ink font-medium">
+                {item.label}
+              </span>
+            ) : (
+              <a
+                href={withBase(item.href)}
+                class="hover:text-ink underline-offset-4 hover:underline"
+              >
+                {item.label}
+              </a>
+            )}
+          </li>
+        );
+      })
+    }
+  </ol>
+</nav>
