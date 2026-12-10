@@ -1,0 +1,8 @@
+---
+import Redirect from '../components/Redirect.astro';
+import mapping from '../../docs/url-mapping.json';
+
+const target = mapping.find(({mode, fromPath}) => mode === 'html-redirect' && fromPath === '/kebersihan/');
+if (!target) throw new Error('Missing migration mapping for /kebersihan/');
+---
+<Redirect to={target.toPath} />

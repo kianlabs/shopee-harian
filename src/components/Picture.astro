@@ -1,0 +1,23 @@
+---
+import type { Media } from '../domain/site';
+import variants from '../data/responsive-images.json';
+import { withBase } from '../utils/paths';
+interface Props { media?: Media; alt?: string; priority?: boolean; ratio?: string; decorative?: boolean; sizes?: string }
+const { media, alt = '', priority = false, ratio = '4/3', decorative = false, sizes: customSizes } = Astro.props;
+const source = media ? withBase(media.path) : undefined;
+const kitchen = media?.path === '/images/editorial/ruang-harian.webp';
+const portrait = media ? (variants as Record<string, Record<string,string>>)[media.path] : undefined;
+const srcset = kitchen
+  ? `${withBase('/images/editorial/ruang-harian-small.webp')} 640w, ${withBase('/images/editorial/ruang-harian-medium.webp')} 820w, ${source} 1250w`
+  : portrait && Object.entries(portrait).map(([width, url]) => withBase(url) + ' ' + width + 'w').join(', ');
+const sizes = customSizes ?? (kitchen ? '(max-width: 680px) 94vw, 50vw'
+  : portrait && (priority ? '(max-width: 680px) 94vw, 46vw' : '(max-width: 680px) 46vw, 30vw'));
+---
+<div class="picture" style={`--ratio:${ratio}`}>
+  <span class="picture-fallback" aria-hidden="true">{alt ? 'H' : 'Harian'}</span>
+  {source && <img src={source} alt={decorative ? '' : media?.alt ?? alt} loading={priority ? 'eager' : 'lazy'} decoding="async"
+    fetchpriority={priority ? 'high' : undefined}
+    srcset={srcset} sizes={sizes}
+    referrerpolicy="no-referrer" />}
+  {media?.aiModified && <span class="image-note">Ilustrasi AI</span>}
+</div>

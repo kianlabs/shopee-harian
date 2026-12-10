@@ -1,0 +1,6 @@
+---
+import EntryIndex from '../../components/EntryIndex.astro';
+import { entries, entryGroups } from '../../domain/site';
+---
+<EntryIndex title="Panduan belanja" description="Cek ukuran, bahan, dan kebutuhanmu sebelum memilih perlengkapan rumah atau pakaian."
+  kind="guide" selection={entries.filter((entry) => entryGroups[entry.type] === 'guides')} />

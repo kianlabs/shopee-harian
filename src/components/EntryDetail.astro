@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Picture from './Picture.astro';
+import Choices from './Choices.astro';
+import PinterestSaveButton from './PinterestSaveButton.astro';
+import ProductCard from './ProductCard.astro';
+import EditorialCard from './EditorialCard.astro';
+import Disclosure from './Disclosure.astro';
+import { stylingTips } from '../domain/styling-tips';
+import { categories, categoryName, comparisonGroup, dateLabel, entries, entryBudget, entryGroups, entryHref, entryLabels,
+  productsFor, rupiah, type Entry } from '../domain/site';
+import { toAbsoluteUrl, withBase } from '../utils/paths';
+
+interface Props { entry: Entry }
+const { entry } = Astro.props;
+const selection = productsFor(entry.productIds);
+const alternatives = productsFor(entry.alternativeIds ?? []);
+const group = entryGroups[entry.type];
+const lookbook = entry.type === 'lookbook';
+const collection = entry.type === 'collection';
+const groupLabel = lookbook ? 'Lookbook' : collection ? 'Koleksi' : 'Panduan belanja';
+const pageType = lookbook ? 'lookbook' : collection ? 'collection' : 'buying_guide';
+const suppliedHero = entry.hero;
+const hero = suppliedHero ?? categories[entry.category as keyof typeof categories]?.image;
+const date = entry.publishedAt;
+const updated = entry.updatedAt;
+const budget = lookbook ? entryBudget(entry) : null;
+const groupToCompare = selection[0] && comparisonGroup(selection[0]);
+const comparable = lookbook && selection.length >= 2 && selection.length <= 3 && groupToCompare &&
+  selection.every((product) => comparisonGroup(product) === groupToCompare);
+const tips = lookbook ? stylingTips[entry.id] : undefined;
+const related = entries.filter((item) => item.id !== entry.id && item.category === entry.category)
+  .sort((a, b) => rank(b) - rank(a)).slice(0, 3);
+function rank(item: Entry) {
+  return (entry.relatedIds?.includes(item.id) ? 8 : 0)
+    + (item.productIds.some((id) => entry.productIds.includes(id)) ? 4 : 0)
+    + (item.type === entry.type ? 2 : 0)
+    + (item.style && item.style === entry.style ? 1 : 0);
+}
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: entry.title,
+  description: entry.description,
+  mainEntityOfPage: toAbsoluteUrl(entryHref(entry), Astro.site),
+  ...(date && { datePublished: date }),
+  ...(updated && { dateModified: updated }),
+  ...(suppliedHero && { image: toAbsoluteUrl(suppliedHero.path, Astro.site) }),
+  ...(entry.author && { author: { '@type': 'Organization', name: entry.author } }),
+};
+---
+<BaseLayout title={entry.seo?.title ?? entry.title} description={entry.seo?.description ?? entry.description}
+  pageType={pageType} category={entry.category} contentId={entry.id} ogType="article" ogImage={hero?.path} jsonLd={structured}>
+  <article class="wrap page">
+    <Breadcrumbs items={[{label:groupLabel, href:`/${group}/`}, {label:entry.title}]} />
+    <div class:list={['entry-intro', {split: Boolean(hero), 'lookbook-intro': lookbook}]}>
+      <div class="page-lead">
+        <p class="meta">{categoryName(entry.category)} / {entryLabels[entry.type]}</p>
+        <h1>{entry.title}</h1>
+        <p>{entry.description}</p>
+        <div class="entry-byline">
+          {entry.author && <span>{entry.author}</span>}
+          {date && <time datetime={date}>{dateLabel(date)}</time>}
+          {updated && updated !== date && <span>Diperbarui <time datetime={updated}>{dateLabel(updated)}</time></span>}
+        </div>
+        {lookbook && <div class="pills">
+          {entry.occasion?.split(' & ').map((occasion) =>
+            <a class="pill" href={withBase(`/lookbooks/?occasion=${encodeURIComponent(occasion)}`)}>{occasion}</a>)}
+          {entry.style && <a class="pill" href={withBase(`/lookbooks/?style=${encodeURIComponent(entry.style)}`)}>{entry.style}</a>}
+        </div>}
+        {lookbook && budget !== null && <div>
+          <p class="price">Estimasi outfit {rupiah(budget)}</p>
+          <p class="meta">Berdasarkan harga referensi, di luar ongkir.</p>
+        </div>}
+        {(lookbook || collection) && <div class="actions">
+          <a class="button" href="#pilihan-produk">{lookbook ? 'Shop the Look' : 'Lihat pilihan produk'}</a>
+          {lookbook && suppliedHero && <PinterestSaveButton mediaPath={suppliedHero.path} description={entry.title} contentId={entry.id} category={entry.category} />}
+          <Choices id={entry.id} category={entry.category} kind={entry.type} />
+        </div>}
+      </div>
+      {hero && <Picture media={hero} alt={suppliedHero ? entry.title : hero.alt} priority ratio={lookbook ? '4/5' : '4/3'} />}
+    </div>
+    {(tips || entry.sections?.length) && <div class="article-body">
+      {tips && <section><h2>Tips padu padan</h2><p>{tips}</p></section>}
+      {entry.sections?.map(({heading, text}) => <section><h2>{heading}</h2><p>{text}</p></section>)}
+    </div>}
+    {selection.length > 0 && <section id="pilihan-produk" class="entry-section" aria-labelledby="entry-products">
+      <div class="section-head">
+        <h2 id="entry-products">{lookbook ? 'Shop the Look' : 'Pilihan produk'}</h2>
+        {comparable && <a href={withBase('/compare/?ids=' + selection.map(({id}) => encodeURIComponent(id)).join(','))}>Bandingkan pilihan</a>}
+      </div>
+      <Disclosure />
+      <div class="grid">
+        {selection.map((product) => <ProductCard product={product} shop={lookbook} offer={!lookbook}
+          position={pageType} contentId={entry.id} />)}
+      </div>
+    </section>}
+    {alternatives.length > 0 && <section class="entry-section" aria-labelledby="alternative-products">
+      <div class="section-head"><h2 id="alternative-products">Pilihan pelengkap</h2></div>
+      <div class="grid">{alternatives.map((product) => <ProductCard product={product} />)}</div>
+    </section>}
+    {related.length > 0 && <section class="entry-section" aria-labelledby="related-entries">
+      <div class="section-head"><h2 id="related-entries">{lookbook ? 'Inspirasi terkait' : 'Bacaan terkait'}</h2></div>
+      <div class="grid">{related.map((item) => <EditorialCard entry={item} />)}</div>
+    </section>}
+  </article>
+</BaseLayout>
+
+<style>
+  .entry-intro { align-items: center; }
+  .entry-intro h1 { font-size: clamp(2.3rem, 5vw, 4.8rem); }
+  .entry-intro .actions :global(.choices) { margin-block: 0; }
+  .entry-byline { display: flex; flex-wrap: wrap; gap: 2px 14px; color: var(--muted); font-size: .86rem; }
+  .entry-section { margin-top: clamp(38px, 6vw, 80px); }
+  .entry-section > :global(.disclosure) { margin-bottom: 16px; }
+  .lookbook-intro > :global(.picture) { --position: 50% 0%; }
+  @media (max-width: 680px) {
+    .lookbook-intro > :global(.picture) { order: -1; }
+  }
+</style>

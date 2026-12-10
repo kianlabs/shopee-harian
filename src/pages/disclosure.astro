@@ -1,0 +1,11 @@
+---
+import InfoPage from '../components/InfoPage.astro';
+import Disclosure from '../components/Disclosure.astro';
+import { withBase } from '../utils/paths';
+---
+<InfoPage title="Pengungkapan affiliate" description="Bagaimana Harian menggunakan tautan affiliate Shopee.">
+  <Disclosure />
+  <h2>Sebelum membeli</h2>
+  <p>Tombol affiliate membuka listing Shopee setelah kamu menekannya. Lihat harga, stok, variasi, dan informasi transaksi yang berlaku di Shopee.</p>
+  <p><a href={withBase('/about/')}>Lihat metode kurasi Harian</a></p>
+</InfoPage>

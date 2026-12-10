@@ -1,0 +1,27 @@
+---
+import { toAbsoluteUrl, withBase } from '../utils/paths';
+
+interface Props { to: string }
+const { to } = Astro.props;
+const href = withBase(to);
+const canonical = new URL(toAbsoluteUrl(href, Astro.site));
+canonical.search = '';
+canonical.hash = '';
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Halaman telah pindah | Harian</title>
+    <link rel="canonical" href={canonical.href} />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content={`0;url=${href}`} />
+  </head>
+  <body>
+    <main>
+      <h1>Halaman telah pindah</h1>
+      <p><a href={href}>Buka halaman baru di Harian</a></p>
+    </main>
+  </body>
+</html>

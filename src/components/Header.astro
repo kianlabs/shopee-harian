@@ -1,102 +1,30 @@
 ---
+import { brand } from '../config/brand.mjs';
 import { withBase } from '../utils/paths';
-
-const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
-const homePath = withBase('/').replace(/\/$/, '') || '/';
-
-const navLinks = [
-  { href: '/', label: 'Beranda' },
-  { href: '/kategori/gamis-kondangan', label: 'Gamis Kondangan' },
-  { href: '/kategori/atasan-casual', label: 'Atasan Casual' },
-  { href: '/kategori/atasan-kantor', label: 'Atasan Kantor' },
-  { href: '/kategori/tas', label: 'Tas Wanita' },
-  { href: '/about', label: 'Tentang' },
+const menu = [
+  ['Home Living', '/home-living/'], ['Fashion', '/fashion/'], ['Panduan', '/guides/'],
+  ['Lookbook', '/lookbooks/'], ['Koleksi', '/collections/'],
 ];
+const current = Astro.url.pathname;
 ---
-
-<header class="sticky top-0 z-40 bg-white border-b border-line">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="flex items-center justify-between h-16">
-      <a
-        href={withBase('/')}
-        class="inline-flex items-center gap-2 min-h-[44px] font-bold tracking-tight text-lg text-ink"
-      >
-        <span class="uppercase tracking-[0.14em] text-base sm:text-lg font-extrabold">
-          Shopee Harian
-        </span>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href={withBase('/')}>{brand.name}<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      {menu.map(([label, href]) => <a href={withBase(href)} aria-current={current.startsWith(withBase(href)) ? 'page' : undefined}>{label}</a>)}
+    </nav>
+    <div class="header-actions">
+      <a class="icon-link" href={withBase('/search/')} aria-label="Cari">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
       </a>
-
-      <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-1">
-        {
-          navLinks.map((link) => {
-            const fullHref = withBase(link.href);
-            const normalizedHref = fullHref.replace(/\/$/, '') || '/';
-            const isActive =
-              link.href === '/'
-                ? currentPath === homePath
-                : currentPath.startsWith(normalizedHref);
-            return (
-              <a
-                href={fullHref}
-                aria-current={isActive ? 'page' : undefined}
-                class:list={[
-                  'px-3 py-2 min-h-[44px] inline-flex items-center text-sm font-medium transition-colors',
-                  isActive
-                    ? 'text-ink underline underline-offset-8 decoration-2'
-                    : 'text-muted hover:text-ink',
-                ]}
-              >
-                {link.label}
-              </a>
-            );
-          })
-        }
-      </nav>
-
-      <details class="md:hidden relative">
-        <summary
-          class="list-none cursor-pointer inline-flex items-center justify-center min-w-[44px] min-h-[44px] border border-line rounded text-ink"
-          aria-label="Buka menu navigasi"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="20"
-            height="20"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <line x1="3" y1="6" x2="21" y2="6" />
-            <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="18" x2="21" y2="18" />
-          </svg>
-        </summary>
-        <nav
-          aria-label="Navigasi mobile"
-          class="absolute right-0 mt-2 w-60 bg-white border border-line rounded shadow-sm py-2 z-50"
-        >
-          {
-            navLinks.map((link) => (
-              <a
-                href={withBase(link.href)}
-                class="block px-4 py-3 min-h-[44px] text-base font-medium text-ink hover:bg-surface"
-              >
-                {link.label}
-              </a>
-            ))
-          }
-          <div class="border-t border-line mt-1 pt-1">
-            <a
-              href={withBase('/faq')}
-              class="block px-4 py-3 min-h-[44px] text-base text-muted hover:bg-surface hover:text-ink"
-            >
-              FAQ
-            </a>
-          </div>
+      <a class="icon-link" href={withBase('/favorites/')} aria-label="Favorit">
+        <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.8 8.7c0 4.4-8.8 10.1-8.8 10.1S3.2 13.1 3.2 8.7a4.6 4.6 0 0 1 8.8-1.8 4.6 4.6 0 0 1 8.8 1.8Z"/></svg>
+      </a>
+      <details class="mobile-nav">
+        <summary>Menu</summary>
+        <nav aria-label="Navigasi seluler">
+          {menu.map(([label, href]) => <a href={withBase(href)} aria-current={current.startsWith(withBase(href)) ? 'page' : undefined}>{label}</a>)}
+          <a href={withBase('/compare/')}>Bandingkan</a>
         </nav>
       </details>
     </div>

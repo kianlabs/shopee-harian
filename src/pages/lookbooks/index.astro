@@ -1,0 +1,6 @@
+---
+import EntryIndex from '../../components/EntryIndex.astro';
+import { entries } from '../../domain/site';
+---
+<EntryIndex title="Lookbook" description="Temukan padu padan untuk ke kantor, bersantai, atau kondangan sesuai gaya dan budgetmu."
+  kind="lookbook" selection={entries.filter(({type}) => type === 'lookbook')} />

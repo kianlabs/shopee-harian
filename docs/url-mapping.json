@@ -1,0 +1,247 @@
+[
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/",
+    "to": "https://kianlabs.github.io/shopee-harian/",
+    "mode": "retained",
+    "fromPath": "/",
+    "toPath": "/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/about/",
+    "to": "https://kianlabs.github.io/shopee-harian/about/",
+    "mode": "retained",
+    "fromPath": "/about/",
+    "toPath": "/about/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/faq/",
+    "to": "https://kianlabs.github.io/shopee-harian/faq/",
+    "mode": "retained",
+    "fromPath": "/faq/",
+    "toPath": "/faq/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/privacy/",
+    "to": "https://kianlabs.github.io/shopee-harian/privacy/",
+    "mode": "retained",
+    "fromPath": "/privacy/",
+    "toPath": "/privacy/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/disclosure/",
+    "to": "https://kianlabs.github.io/shopee-harian/disclosure/",
+    "mode": "restored",
+    "fromPath": "/disclosure/",
+    "toPath": "/disclosure/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/jipclo-kaos-oversized-16s/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/jipclo-kaos-oversized-16s/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/jipclo-kaos-oversized-16s/",
+    "toPath": "/products/jipclo-kaos-oversized-16s/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/bostanten-emma-bag/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/bostanten-emma-bag/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/bostanten-emma-bag/",
+    "toPath": "/products/bostanten-emma-bag/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/hody-ayana-bag/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/hody-ayana-bag/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/hody-ayana-bag/",
+    "toPath": "/products/hody-ayana-bag/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/midun-asria-cardigan/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/midun-asria-cardigan/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/midun-asria-cardigan/",
+    "toPath": "/products/midun-asria-cardigan/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/hiza-keyko-tunic/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/hiza-keyko-tunic/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/hiza-keyko-tunic/",
+    "toPath": "/products/hiza-keyko-tunic/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/jdf-livia-top-renda/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/jdf-livia-top-renda/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/jdf-livia-top-renda/",
+    "toPath": "/products/jdf-livia-top-renda/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/adibabyara-qadija-dress/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/adibabyara-qadija-dress/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/adibabyara-qadija-dress/",
+    "toPath": "/products/adibabyara-qadija-dress/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/produk/alln-cardigan-rajut-totol/",
+    "to": "https://kianlabs.github.io/shopee-harian/products/alln-cardigan-rajut-totol/",
+    "mode": "html-redirect",
+    "fromPath": "/produk/alln-cardigan-rajut-totol/",
+    "toPath": "/products/alln-cardigan-rajut-totol/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/outfit/dress-kondangan-elegan-emma-bag/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/dress-kondangan-elegan-emma-bag/",
+    "mode": "html-redirect",
+    "fromPath": "/outfit/dress-kondangan-elegan-emma-bag/",
+    "toPath": "/lookbooks/dress-kondangan-elegan-emma-bag/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/outfit/smart-casual-kantor-korean-cardigan/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/smart-casual-kantor-korean-cardigan/",
+    "mode": "html-redirect",
+    "fromPath": "/outfit/smart-casual-kantor-korean-cardigan/",
+    "toPath": "/lookbooks/smart-casual-kantor-korean-cardigan/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/outfit/streetwear-oversized-hangout-harian/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/streetwear-oversized-hangout-harian/",
+    "mode": "html-redirect",
+    "fromPath": "/outfit/streetwear-oversized-hangout-harian/",
+    "toPath": "/lookbooks/streetwear-oversized-hangout-harian/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/outfit/etnik-modern-keyko-tunic-daily/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/etnik-modern-keyko-tunic-daily/",
+    "mode": "html-redirect",
+    "fromPath": "/outfit/etnik-modern-keyko-tunic-daily/",
+    "toPath": "/lookbooks/etnik-modern-keyko-tunic-daily/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/outfit/korean-cafe-look-livia-blouse/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/korean-cafe-look-livia-blouse/",
+    "mode": "html-redirect",
+    "fromPath": "/outfit/korean-cafe-look-livia-blouse/",
+    "toPath": "/lookbooks/korean-cafe-look-livia-blouse/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/outfit/tas-minimalis-daily-ke-kantor/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/tas-minimalis-daily-ke-kantor/",
+    "mode": "html-redirect",
+    "fromPath": "/outfit/tas-minimalis-daily-ke-kantor/",
+    "toPath": "/lookbooks/tas-minimalis-daily-ke-kantor/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/gamis-kondangan/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/?occasion=Kondangan",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/gamis-kondangan/",
+    "toPath": "/lookbooks/?occasion=Kondangan"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/gamis-daily/",
+    "to": "https://kianlabs.github.io/shopee-harian/fashion/",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/gamis-daily/",
+    "toPath": "/fashion/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/atasan-casual/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=fashion&type=product&sub=atasan",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/atasan-casual/",
+    "toPath": "/search/?category=fashion&type=product&sub=atasan"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/atasan-kantor/",
+    "to": "https://kianlabs.github.io/shopee-harian/lookbooks/?occasion=Kantor",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/atasan-kantor/",
+    "toPath": "/lookbooks/?occasion=Kantor"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/one-set/",
+    "to": "https://kianlabs.github.io/shopee-harian/fashion/",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/one-set/",
+    "toPath": "/fashion/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/bawahan/",
+    "to": "https://kianlabs.github.io/shopee-harian/fashion/",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/bawahan/",
+    "toPath": "/fashion/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/tas/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=fashion&type=product&sub=tas",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/tas/",
+    "toPath": "/search/?category=fashion&type=product&sub=tas"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/sepatu/",
+    "to": "https://kianlabs.github.io/shopee-harian/fashion/",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/sepatu/",
+    "toPath": "/fashion/"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kategori/hijab/",
+    "to": "https://kianlabs.github.io/shopee-harian/fashion/",
+    "mode": "html-redirect",
+    "fromPath": "/kategori/hijab/",
+    "toPath": "/fashion/"
+  },
+  {
+    "from": "https://shopeeharian.vercel.app/",
+    "to": "https://kianlabs.github.io/shopee-harian/home-living/",
+    "mode": "pending-owner",
+    "fromPath": "/",
+    "toPath": "/home-living/"
+  },
+  {
+    "from": "https://shopeeharian.vercel.app/dapur/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=dapur",
+    "mode": "pending-owner",
+    "fromPath": "/dapur/",
+    "toPath": "/search/?category=home-living&type=product&sub=dapur"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/dapur/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=dapur",
+    "mode": "html-redirect",
+    "fromPath": "/dapur/",
+    "toPath": "/search/?category=home-living&type=product&sub=dapur"
+  },
+  {
+    "from": "https://shopeeharian.vercel.app/organizer/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=organizer",
+    "mode": "pending-owner",
+    "fromPath": "/organizer/",
+    "toPath": "/search/?category=home-living&type=product&sub=organizer"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/organizer/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=organizer",
+    "mode": "html-redirect",
+    "fromPath": "/organizer/",
+    "toPath": "/search/?category=home-living&type=product&sub=organizer"
+  },
+  {
+    "from": "https://shopeeharian.vercel.app/kebersihan/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=kebersihan",
+    "mode": "pending-owner",
+    "fromPath": "/kebersihan/",
+    "toPath": "/search/?category=home-living&type=product&sub=kebersihan"
+  },
+  {
+    "from": "https://kianlabs.github.io/shopee-harian/kebersihan/",
+    "to": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=kebersihan",
+    "mode": "html-redirect",
+    "fromPath": "/kebersihan/",
+    "toPath": "/search/?category=home-living&type=product&sub=kebersihan"
+  }
+]

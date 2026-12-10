@@ -4,25 +4,18 @@ import { toAbsoluteUrl } from '../utils/paths';
 interface Props {
   mediaPath: string;
   description: string;
-  pagePath?: string;
+  contentId: string;
+  category: string;
 }
-
-const { mediaPath, description, pagePath } = Astro.props;
-
-const targetPageUrl = toAbsoluteUrl(pagePath ?? Astro.url.pathname, Astro.site);
-const fullMediaUrl = toAbsoluteUrl(mediaPath, Astro.site);
-
-const pinUrl = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(
-  targetPageUrl
-)}&media=${encodeURIComponent(fullMediaUrl)}&description=${encodeURIComponent(description)}`;
+const { mediaPath, description, contentId, category } = Astro.props;
+const pinUrl = new URL('https://www.pinterest.com/pin/create/button/');
+pinUrl.search = new URLSearchParams({
+  url: toAbsoluteUrl(Astro.url.pathname, Astro.site),
+  media: toAbsoluteUrl(mediaPath, Astro.site),
+  description,
+}).toString();
 ---
-
-<a
-  href={pinUrl}
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label={`Save ${description} ke Pinterest`}
-  class="absolute top-2.5 right-2.5 z-20 inline-flex items-center justify-center min-h-[44px] min-w-[64px] px-3.5 rounded-full bg-pinterest hover:bg-pinterest-hover text-white text-sm font-semibold transition-opacity opacity-95 sm:opacity-0 sm:group-hover:opacity-100 sm:focus:opacity-100"
->
-  Save
+<a href={pinUrl.href} class="text-button" target="_blank" rel="noopener noreferrer"
+  data-track="pinterest_share" data-content-id={contentId} data-category={category}>
+  Simpan ke Pinterest
 </a>

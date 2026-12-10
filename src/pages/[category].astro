@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Picture from '../components/Picture.astro';
+import ProductCard from '../components/ProductCard.astro';
+import EditorialCard from '../components/EditorialCard.astro';
+import { categories, entries, products } from '../domain/site';
+import { withBase } from '../utils/paths';
+
+export function getStaticPaths() {
+  return Object.entries(categories).filter(([key]) => products.some((product) => product.category === key) &&
+    entries.some((entry) => entry.category === key))
+    .map(([category, info]) => ({ params: {category}, props: {info} }));
+}
+const {category} = Astro.params;
+const {info} = Astro.props;
+const selection = products.filter((product) => product.category === category);
+const stories = entries.filter((entry) => entry.category === category);
+---
+<BaseLayout title={info.name} description={info.description} category={category} pageType="category" ogImage={info.image?.path}>
+  <div class="wrap page">
+    <Breadcrumbs items={[{label: info.name}]} />
+    <div class="split">
+      <div class="page-lead">
+        <p class="meta">{info.name}</p><h1>{info.title}</h1><p>{info.description}</p>
+        <a class="button" href={withBase('/search/?type=product&category=' + category)}>Cari dan filter produk</a>
+        <div class="pills">
+          {Object.entries(info.subcategories).filter(([key]) => selection.some(({subcategory}) => key === subcategory)).map(([key, label]) =>
+            <a class="pill" href={withBase('/search/?type=product&category=' + category + '&sub=' + key)}>{label}</a>
+          )}
+        </div>
+      </div>
+      <Picture media={info.image} alt={info.name} priority ratio="7/4" />
+    </div>
+    <div class="section"><div class="section-head"><h2>Pilihan produk</h2><a href={withBase('/search/?type=product&category=' + category)}>Lihat {selection.length} produk</a></div>
+      <div class="grid four">{selection.slice(0, 8).map((product) => <ProductCard product={product} />)}</div>
+    </div>
+    <div class="section"><div class="section-head"><h2>Panduan & inspirasi</h2></div>
+      <div class="grid">{stories.map((entry) => <EditorialCard entry={entry} />)}</div>
+    </div>
+  </div>
+</BaseLayout>

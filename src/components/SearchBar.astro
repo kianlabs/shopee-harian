@@ -1,0 +1,9 @@
+---
+import {withBase} from '../utils/paths';
+const {id = 'global-query', placeholder = 'Cari produk, panduan, atau lookbook'} = Astro.props;
+---
+<form class="global-search" action={withBase('/search/')} role="search">
+  <label class="visually-hidden" for={id}>{placeholder}</label>
+  <input type="search" id={id} name="q" placeholder={placeholder} maxlength="100" />
+  <button class="button" type="submit">Cari</button>
+</form>

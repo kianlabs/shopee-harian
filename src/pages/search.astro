@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ProductCard from '../components/ProductCard.astro';
+import EditorialCard from '../components/EditorialCard.astro';
+import { activeCategories, entries, entryBudget, entryLabels, products, subcategoryName } from '../domain/site';
+import { withBase } from '../utils/paths';
+const types = [...new Set(products.flatMap(({category, comparisonType}) =>
+  comparisonType ? [category + ':' + comparisonType] : []
+))].sort();
+const suggestions = [...products.map(({name}) => name), ...entries.map(({title}) => title)];
+---
+<BaseLayout title="Cari produk & panduan" description="Telusuri produk, panduan belanja, koleksi, dan lookbook Harian." pageType="search" noindex>
+  <div class="wrap page">
+    <Breadcrumbs items={[{label:'Cari'}]} />
+    <div class="page-lead"><h1>Cari pilihanmu.</h1><p>Temukan produk, panduan, koleksi, atau ide padu padan dari satu tempat.</p></div>
+    <form class="filters" data-search action={withBase('/search/')} role="search" hidden>
+      <label class="wide">Kata kunci<input type="search" name="q" placeholder="Contoh: cardigan atau organizer" autocomplete="off" list="suggestions" maxlength="100" /></label>
+      <datalist id="suggestions">{suggestions.map((label) => <option value={label}></option>)}</datalist>
+      <label>Kategori<select name="category"><option value="">Semua kategori</option>
+        {activeCategories.map(([key, value]) => <option value={key}>{value.name}</option>)}
+      </select></label>
+      <label>Subkategori<select name="sub"><option value="">Semua subkategori</option>
+        {activeCategories.flatMap(([key, value]) => Object.entries(value.subcategories).map(([sub, label]) => <option value={sub} data-category={key}>{label}</option>))}
+      </select></label>
+      <label>Jenis produk<select name="kind"><option value="">Semua jenis produk</option>
+        {types.map((value) => {
+          const [category, label] = value.split(':');
+          return <option value={value} data-category={category}>{label.replaceAll('-', ' ')}</option>;
+        })}
+      </select></label>
+      <label>Jenis hasil<select name="type"><option value="">Semua hasil</option><option value="product">Produk</option>
+        {Object.entries(entryLabels).filter(([key]) => entries.some(({type}) => type === key)).map(([key, label]) => <option value={key}>{label}</option>)}
+      </select></label>
+      <label>Harga minimum (Rp)<input inputmode="numeric" type="number" name="min" min="0" step="1" max="1000000000" /></label>
+      <label>Harga maksimum (Rp)<input inputmode="numeric" type="number" name="max" min="0" step="1" max="1000000000" /></label>
+      <label>Urutkan<select name="sort"><option value="">Relevansi</option><option value="price-asc">Harga terendah</option><option value="price-desc">Harga tertinggi</option><option value="name">Nama A–Z</option></select></label>
+      <div class="actions wide"><button type="submit" class="button">Tampilkan hasil</button><a class="button secondary" data-reset href={withBase('/search/')}>Reset filter</a></div>
+    </form>
+    <noscript><p>Aktifkan JavaScript untuk memakai pencarian dan filter. Semua pilihan tersedia di bawah.</p></noscript>
+    <p class="result-count" data-count role="status">{products.length + entries.length} hasil</p>
+    <p class="empty" data-no-results hidden>Belum ada hasil yang cocok. Coba kata kunci yang lebih singkat atau kosongkan filter harga.</p>
+    <div class="pills" data-suggestions hidden><a class="pill" href={withBase('/search/?category=home-living')}>Jelajahi Home Living</a><a class="pill" href={withBase('/search/?category=fashion')}>Jelajahi Fashion</a></div>
+    <div class="grid four" data-result-grid>
+      {products.map((product) => <div data-result data-title={product.name}
+        data-text={[product.name, product.description, product.brand, subcategoryName(product.category, product.subcategory), ...Object.values(product.specifications ?? {})].join(' ')}
+        data-category={product.category} data-kind={product.comparisonType ? product.category + ":" + product.comparisonType : undefined} data-type="product" data-sub={product.subcategory} data-price={product.referencePrice?.amount}>
+        <ProductCard product={product} /></div>)}
+      {entries.map((entry) => <div data-result data-title={entry.title}
+        data-text={[entry.title, entry.description, entry.occasion, entry.style, entryLabels[entry.type], ...(entry.sections ?? []).map(({heading}) => heading)].join(' ')}
+        data-category={entry.category} data-type={entry.type} data-price={entry.type === 'lookbook' ? (entryBudget(entry) ?? undefined) : undefined}>
+        <EditorialCard entry={entry} /></div>)}
+    </div>
+  </div>
+  <script>
+    import '../client/search';
+  </script>
+</BaseLayout>

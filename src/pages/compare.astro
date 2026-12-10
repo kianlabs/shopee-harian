@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import CompareTemplate from '../components/CompareTemplate.astro';
+import Disclosure from '../components/Disclosure.astro';
+import { comparableProducts, comparisonGroup } from '../domain/site';
+import { withBase } from '../utils/paths';
+---
+<BaseLayout title="Bandingkan produk" description="Bandingkan hingga tiga produk sejenis berdasarkan harga referensi dan spesifikasi yang tersedia." pageType="compare" noindex>
+  <div class="wrap page">
+    <Breadcrumbs items={[{label:'Bandingkan'}]} />
+    <div class="page-lead"><h1>Bandingkan produk.</h1><p>Pilih dua atau tiga produk sejenis. Perbedaan pada data yang tersedia ditandai di tabel.</p></div>
+    <form data-comparison-form class="actions" hidden>
+      <label for="compare-product">Pilih produk</label>
+      <select id="compare-product" class="compare-select" required><option value="">Pilih dari katalog</option>
+        {comparableProducts.map((product) => <option value={product.id} data-group={comparisonGroup(product)}>{product.name}</option>)}
+      </select>
+      <button type="submit" class="button">Tambahkan</button>
+      <a href={withBase('/search/?type=product')}>Cari produk</a>
+    </form>
+    <p class="result-count" data-comparison-status role="status"></p>
+    <p class="empty" data-comparison-empty>Pilih produk untuk mulai membandingkan.</p>
+    <p class="meta table-scroll-cue" data-comparison-cue hidden>Geser tabel untuk melihat semua produk.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabel perbandingan produk" data-comparison-table hidden>
+      <table><caption class="visually-hidden">Perbandingan produk pilihan</caption><thead><tr><th scope="col">Atribut</th></tr></thead><tbody></tbody></table>
+    </div>
+    <Disclosure />
+    {comparableProducts.map((product) => <CompareTemplate product={product} />)}
+    <noscript><p>Aktifkan JavaScript untuk membuat perbandingan.</p></noscript>
+  </div>
+  <script>
+    import '../client/compare';
+  </script>
+</BaseLayout>

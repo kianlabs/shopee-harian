@@ -1,15 +1,13 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
+import { brand } from './src/config/brand.mjs';
 
 export default defineConfig({
-  site: 'https://kianlabs.github.io/shopee-harian',
-  base: '/shopee-harian',
+  site: brand.site,
+  base: brand.base,
   output: 'static',
+  trailingSlash: 'always',
   integrations: [
-    tailwind({
-      applyBaseStyles: false,
-    }),
-    sitemap(),
+    sitemap({ filter: (page) => !/\/(produk|outfit|kategori|search|compare|favorites|dapur|organizer|kebersihan)(\/|$)/.test(new URL(page).pathname.replace(brand.base, '')) }),
   ],
 });

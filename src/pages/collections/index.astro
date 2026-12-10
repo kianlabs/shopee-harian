@@ -1,0 +1,6 @@
+---
+import EntryIndex from '../../components/EntryIndex.astro';
+import { entries } from '../../domain/site';
+---
+<EntryIndex title="Koleksi" description="Temukan pilihan produk berdasarkan kebutuhan sehari-hari, dari menata dapur sampai merapikan kamar kos."
+  kind="collection" selection={entries.filter(({type}) => type === 'collection')} />
