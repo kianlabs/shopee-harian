@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ProductCard from '../components/ProductCard.astro';
 import EditorialCard from '../components/EditorialCard.astro';
-import { activeCategories, entries, entryBudget, entryLabels, products, subcategoryName } from '../domain/site';
+import { activeCategories, entries, entryBudget, entryLabels, products, subcategoryGroups, subcategoryName } from '../domain/site';
 import { withBase } from '../utils/paths';
 const types = [...new Set(products.flatMap(({category, comparisonType}) =>
   comparisonType ? [category + ':' + comparisonType] : []
@@ -21,7 +21,7 @@ const suggestions = [...products.map(({name}) => name), ...entries.map(({title})
         {activeCategories.map(([key, value]) => <option value={key}>{value.name}</option>)}
       </select></label>
       <label>Subkategori<select name="sub"><option value="">Semua subkategori</option>
-        {activeCategories.flatMap(([key, value]) => Object.entries(value.subcategories).map(([sub, label]) => <option value={sub} data-category={key}>{label}</option>))}
+        {activeCategories.flatMap(([category]) => subcategoryGroups(category).map(({key, label}) => <option value={key} data-category={category}>{label}</option>))}
       </select></label>
       <label>Jenis produk<select name="kind"><option value="">Semua jenis produk</option>
         {types.map((value) => {

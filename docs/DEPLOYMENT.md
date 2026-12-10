@@ -6,7 +6,7 @@ Target produksi kandidat adalah proyek GitHub Pages yang sudah ada di `https://k
 
 1. Jalankan `npm ci`, `npm run check`, `npm test`, `npm run build`, dan `npm run test:static`.
 2. Jalankan preview lokal dan suite browser. GitHub Actions mengunggah artifact `harian-preview` pada branch kandidat dan pull request.
-3. Pastikan data gambar diizinkan, lakukan sampel verifikasi atribusi affiliate, tinjau hasil QA, dan konfirmasi konfigurasi analytics serta Muse dengan pemilik.
+3. Tinjau [hasil verifikasi hak gambar dan affiliate](CUTOVER-VERIFICATION.md), hasil QA, serta konfigurasi analytics dan Muse bersama pemilik.
 4. Simpan SHA terakhir yang melayani produksi, Git bundle, dan salinan aset build untuk rollback.
 
 ## Cutover setelah persetujuan pemilik

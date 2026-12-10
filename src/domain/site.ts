@@ -51,7 +51,25 @@ export interface Entry {
   seo?: {title?: string; description?: string};
   status: string;
 }
-export const products = (data.products as Product[]).filter(({ status }) => status === 'published');
+// Keep the source taxonomy in the snapshot for migration and publication tooling.
+const homeBrowseGroups = new Map([
+  ['P-1106667928-26554171111', 'dekorasi'],
+  ['P-1542975957-42372695695', 'dekorasi'],
+  ['P-857136196-25765272260', 'dekorasi'],
+  ['P-3417517-24629851778', 'kebersihan'],
+  ['P-369346857-27680627689', 'penyimpanan'],
+  ['P-1001893000-22342849965', 'penyimpanan'],
+  ['P-1001893000-23851220047', 'penyimpanan'],
+  ['P-281272694-4851331170', 'penyimpanan'],
+]);
+export const products = (data.products as Product[])
+  .filter(({status}) => status === 'published')
+  .map((product) => ({
+    ...product,
+    subcategory: product.category === 'home-living'
+      ? homeBrowseGroups.get(product.id) ?? product.subcategory
+      : product.subcategory,
+  }));
 export const entries = (data.content as Entry[]).filter(({ status }) => status === 'published');
 interface Category {
   name: string;
@@ -65,8 +83,8 @@ export const categories: Record<string, Category> = {
   ...Object.fromEntries(Object.entries(expandedCategories).filter(([, value]) => value.status === 'published')),
   'home-living': {
     name: 'Home Living', title: 'Ruang yang bekerja untukmu.',
-    description: 'Peralatan dapur, organizer, dan kebutuhan kebersihan untuk rumah yang lebih mudah dirawat.',
-    subcategories: {dapur: 'Dapur', organizer: 'Organizer', kebersihan: 'Kebersihan'},
+    description: 'Peralatan dapur, penyimpanan, dekorasi, dan perlengkapan bersih-bersih untuk rumah sehari-hari.',
+    subcategories: {dapur: 'Dapur', penyimpanan: 'Penyimpanan', organizer: 'Organizer', kebersihan: 'Kebersihan', dekorasi: 'Dekorasi'},
     image: {path:'/images/editorial/ruang-harian.webp', source:'Ilustrasi Harian', rights:'owned', aiModified:true, alt:'Ilustrasi dapur dengan rak kayu dan wadah kaca'} as Media,
   },
   fashion: {
@@ -121,3 +139,16 @@ export function compareChoice(product: Product) {
 export const activeCategories = Object.entries(categories).filter(([key]) =>
   products.some(({category}) => category === key) && entries.some(({category}) => category === key)
 );
+
+export function subcategoryGroups(category: string) {
+  return Object.entries(categories[category]?.subcategories ?? {}).flatMap(([key, label]) => {
+    const items = products.filter((product) => product.category === category && product.subcategory === key);
+    return items.length ? [{key, label, items}] : [];
+  });
+}
+
+export function categorySearchHref(category: string, subcategory?: string) {
+  const filters = new URLSearchParams({category, type: 'product'});
+  if (subcategory) filters.set('sub', subcategory);
+  return withBase('/search/?' + filters);
+}

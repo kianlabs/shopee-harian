@@ -194,6 +194,31 @@ def search_flow(page, base):
     assert hits.count() >= 58
 
 
+def category_flow(page, base):
+    for category, name, groups, example in (
+        ("home-living", "Home Living", {"Dapur": 25, "Penyimpanan": 4, "Organizer": 7, "Kebersihan": 11, "Dekorasi": 3}, "Dekorasi"),
+        ("fashion", "Fashion", {"Atasan": 5, "Dress": 1, "Tas": 2}, "Tas"),
+    ):
+        visit(page, base)
+        directory = page.get_by_role("region", name="Jelajahi kategori")
+        navigation = directory.get_by_role("navigation", name=f"Subkategori {name}")
+        expect(navigation.get_by_role("link")).to_have_count(len(groups))
+        for group, count in groups.items():
+            link = navigation.get_by_role("link", name=f"{group} {count} produk", exact=True)
+            expect(link).to_be_visible()
+
+        directory.get_by_role("link", name=name, exact=True).click()
+        page.wait_for_url(base + category + "/")
+        group_headings = page.locator("section.category-products h2")
+        expect(group_headings).to_have_text(list(groups))
+        group_section = page.get_by_role("region", name=example, exact=True)
+        count = groups[example]
+        group_section.get_by_role("link", name=f"Lihat {count} produk {example}").click()
+        expect(page.locator('[data-search] select[name="category"]')).to_have_value(category)
+        expect(page.locator('[data-search] select[name="sub"]')).to_have_value(example.lower())
+        expect(page.locator("[data-result]:visible")).to_have_count(count)
+
+
 def comparison_flow(page, base):
     visit(page, base + PAGES["product"])
     page.locator('main [data-compare="bostanten-emma-bag"]').first.click()
@@ -249,6 +274,9 @@ def routing_flow(browser, base):
         ("produk/bostanten-emma-bag/", PAGES["product"]),
         ("outfit/smart-casual-kantor-korean-cardigan/", PAGES["lookbook"]),
         ("kategori/tas/", "search/?category=fashion&type=product&sub=tas"),
+        ("dapur/", "search/?category=home-living&type=product&sub=dapur"),
+        ("organizer/", "search/?category=home-living&type=product&sub=organizer"),
+        ("kebersihan/", "search/?category=home-living&type=product&sub=kebersihan"),
     ):
         page.goto(base + old, wait_until="domcontentloaded")
         page.wait_for_url(base + latest)
@@ -324,11 +352,12 @@ def main():
                     page = browser.new_page(viewport={"width": width, "height": 900})
                     keyboard_flow(page, base, width)
                     search_flow(page, base)
+                    category_flow(page, base)
                     editorial_flows(page, base)
                     favorites_flow(page, base)
                     comparison_flow(page, base)
                     page.close()
-                    print(f"Keyboard, search, editorial, favorites, and comparison flows passed at {width}px")
+                    print(f"Keyboard, search, categories, editorial, favorites, and comparison flows passed at {width}px")
                 routing_flow(browser, base)
                 analytics_flow(browser, base)
         browser.close()

@@ -65,3 +65,7 @@ python3 -m venv /tmp/harian-qa
 ```
 
 Bukti lokal terdapat di `.harian-evidence/qa/before/` dan `.harian-evidence/qa/after/`. Uji browser dan audit laboratorium dijalankan pada Chromium. Pengujian pembaca layar lintas browser dan pengukuran Core Web Vitals dari pengguna nyata memerlukan sesi tersendiri.
+
+## Revisi navigasi kategori
+
+Build revisi tetap 117 halaman dan 87 URL sitemap. Audit statis memeriksa 2.765 referensi internal serta 141 kemunculan tautan affiliate. Playwright memverifikasi jumlah produk di delapan subkategori, tautan kategori di beranda, filter Dekorasi dan Tas, serta rute lama di layar 390 dan 1440 piksel. Skor Lighthouse di atas berasal dari kandidat sebelum perubahan navigasi kategori.

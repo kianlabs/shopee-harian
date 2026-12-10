@@ -24,10 +24,10 @@ Audit meninjau halaman katalog, metadata, komponen responsive, aset, workflow, d
 | Pemeriksaan | Hasil |
 | --- | --- |
 | Produk sumber dan hasil | 50 Home Living + 8 Fashion → 58 produk |
-| Kategori utama dan subkategori terbit | 2 kategori dengan 6 subkategori berisi produk |
+| Kategori utama dan subkategori terbit | 2 kategori dengan 8 subkategori penelusuran berisi produk |
 | Duplikat dan invalid | 0 duplikat identitas marketplace. 0 produk dikeluarkan. |
 | Harga | 57 harga referensi dari sumber, termasuk 19 harga mulai. Greenland Tudung Saji dipertahankan dengan harga kosong karena sumber hanya menyebut brief UGC. |
-| Tautan affiliate | 58 string sama persis dengan sumber, termasuk tracking ID, sub-ID, dan suffix. Struktur tujuan cocok dengan ID sumber. Tujuan aktif dan atribusi/payout belum diuji melalui Shopee. |
+| Tautan affiliate | 58 string sama persis dengan sumber, termasuk tracking ID, sub-ID, dan suffix. Struktur tujuan cocok dengan ID sumber. Status aktif, pengalihan, dan atribusi masih tertunda. |
 | Editorial | 6 lookbook sumber dipertahankan. 10 panduan dan 3 koleksi baru. |
 | Foto dan visual editorial | 50 URL CDN produk dipertahankan. 8 JPEG produk, 6 JPEG lookbook, dan 5 gambar kategori arsip dari Fashion dipertahankan. 14 foto lokal aktif memiliki dua turunan WebP. Foto suasana dapur baru memiliki tiga ukuran WebP dan label AI. |
 | Hak gambar | 64 referensi aktif berasal dari sumber dengan hak tertulis belum diverifikasi. Asal gambar dan status disimpan di snapshot. Enam visual lookbook sumber ditandai AI. |
@@ -38,3 +38,5 @@ Script migrasi memakai URL listing marketplace sebagai identitas duplikat, mempe
 Pemeriksaan referensi menemukan 64 jalur aktif yang unik, sehingga tidak ada sumber gambar aktif yang perlu digabung. Artefak hasil build sekitar 7,5 MiB termasuk JPEG lama yang URL-nya dipertahankan.
 
 Pemeriksaan HTTP HEAD untuk semua 50 URL CDN produk Home Living mengembalikan HTTP 200 dan tipe `image/jpeg`. Hasil ini membuktikan URL dapat dilayani saat audit, sedangkan hak penggunaan tetap menunggu bukti.
+
+Beranda, halaman kategori, dan pencarian kini memakai kelompok penelusuran yang sama. Home Living menampilkan Dapur, Penyimpanan, Organizer, Kebersihan, dan Dekorasi. Fashion menampilkan Atasan, Dress, dan Tas. Kelompok asal tetap tercatat di snapshot; ID dan URL produk dipertahankan. Rincian hak aset dan verifikasi affiliate ada di [Verifikasi sebelum cutover](CUTOVER-VERIFICATION.md).

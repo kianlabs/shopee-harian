@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBar from '../components/SearchBar.astro';
+import CategoryDirectory from '../components/CategoryDirectory.astro';
 import Picture from '../components/Picture.astro';
 import ProductCard from '../components/ProductCard.astro';
 import EditorialCard from '../components/EditorialCard.astro';
 import Section from '../components/Section.astro';
 import { brand } from '../config/brand.mjs';
-import { activeCategories, categories, entries, entryHref, products, productsFor } from '../domain/site';
+import { categories, entries, entryHref, products, productsFor } from '../domain/site';
 import { withBase as url } from '../utils/paths';
 
 const guides = entries.filter(({type}) => type === 'guide');
@@ -42,12 +43,7 @@ const budget = products.filter(({referencePrice}) => referencePrice && !referenc
     <a class="pill" href={url('/search/?max=100000&type=product')}>Di bawah Rp100 ribu</a>
   </div></div></div>
 
-  <Section title="Jelajahi kategori" columns="two">
-    {activeCategories.map(([key, category]) => <a class="category-link" href={url('/' + key + '/')}>
-      <Picture media={category.image} decorative ratio="1/1" />
-      <div class="card-body"><h3>{category.name}</h3><p>{category.description}</p></div>
-    </a>)}
-  </Section>
+  <CategoryDirectory />
   <Section title="Pilihan redaksi" columns="four" href={url('/search/?type=product')} label="Buka katalog">
     {featured.map((product) => <ProductCard product={product} />)}
   </Section>
