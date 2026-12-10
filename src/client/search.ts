@@ -63,7 +63,10 @@ function render() {
     return sort === 'price-asc' ? a.price - b.price : b.price - a.price;
   });
   else if (keywords.length) matches.sort((a, b) => Number(b.title.includes(query)) - Number(a.title.includes(query)));
-  grid.append(...matches.map(({row}) => row));
+  const visible = Array.from(grid.querySelectorAll<HTMLElement>('[data-result]:not([hidden])'));
+  if (matches.some(({row}, index) => visible[index] !== row)) {
+    grid.append(...matches.map(({row}) => row));
+  }
   count.textContent = `${matches.length} hasil`;
   empty.hidden = matches.length > 0;
   suggestions.hidden = matches.length > 0;
@@ -93,6 +96,5 @@ form.addEventListener('change', (event) => {
 window.addEventListener('popstate', () => { restore(); render(); });
 restore();
 render();
-form.hidden = false;
 if (control('q').value) track('search');
 if (params.slice(1).some((name) => control(name).value)) track('filter_applied', {category:control('category').value});

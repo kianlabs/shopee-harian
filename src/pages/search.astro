@@ -14,7 +14,7 @@ const suggestions = [...products.map(({name}) => name), ...entries.map(({title})
   <div class="wrap page">
     <Breadcrumbs items={[{label:'Cari'}]} />
     <div class="page-lead"><h1>Cari pilihanmu.</h1><p>Temukan produk, panduan, koleksi, atau ide padu padan dari satu tempat.</p></div>
-    <form class="filters" data-search action={withBase('/search/')} role="search" hidden>
+    <form class="filters" data-search action={withBase('/search/')} role="search">
       <label class="wide">Kata kunci<input type="search" name="q" placeholder="Contoh: cardigan atau organizer" autocomplete="off" list="suggestions" maxlength="100" /></label>
       <datalist id="suggestions">{suggestions.map((label) => <option value={label}></option>)}</datalist>
       <label>Kategori<select name="category"><option value="">Semua kategori</option>
@@ -37,7 +37,11 @@ const suggestions = [...products.map(({name}) => name), ...entries.map(({title})
       <label>Urutkan<select name="sort"><option value="">Relevansi</option><option value="price-asc">Harga terendah</option><option value="price-desc">Harga tertinggi</option><option value="name">Nama A–Z</option></select></label>
       <div class="actions wide"><button type="submit" class="button">Tampilkan hasil</button><a class="button secondary" data-reset href={withBase('/search/')}>Reset filter</a></div>
     </form>
-    <noscript><p>Aktifkan JavaScript untuk memakai pencarian dan filter. Semua pilihan tersedia di bawah.</p></noscript>
+    <noscript>
+      <style is:inline>[data-search] { display: none; }</style>
+      <p>Aktifkan JavaScript untuk memakai pencarian dan filter. Semua pilihan tersedia di bawah.</p>
+    </noscript>
+    <h2 class="visually-hidden">Hasil pencarian</h2>
     <p class="result-count" data-count role="status">{products.length + entries.length} hasil</p>
     <p class="empty" data-no-results hidden>Belum ada hasil yang cocok. Coba kata kunci yang lebih singkat atau kosongkan filter harga.</p>
     <div class="pills" data-suggestions hidden><a class="pill" href={withBase('/search/?category=home-living')}>Jelajahi Home Living</a><a class="pill" href={withBase('/search/?category=fashion')}>Jelajahi Fashion</a></div>

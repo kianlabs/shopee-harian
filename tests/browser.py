@@ -287,8 +287,17 @@ def routing_flow(browser, base):
     visit(page, base + PAGES["product"])
     expect(page.get_by_role("heading", name="Bostanten Emma Bag")).to_be_visible()
     expect(page.locator('main a[rel~="sponsored"]').first).to_be_visible()
+    visit(page, base + "search/")
+    expect(page.locator("[data-search]")).to_be_hidden()
+    expect(page.locator("[data-result]:visible").first).to_be_visible()
     page.close()
-    print("Legacy routes, custom 404 artifact, and static product detail verified")
+
+    page = browser.new_page()
+    page.route("**/_astro/*.js", lambda route: route.abort())
+    visit(page, base + "search/")
+    expect(page.get_by_role("search")).to_be_visible()
+    page.close()
+    print("Legacy routes, custom 404, and search first render verified")
 
 
 def analytics_flow(browser, base):

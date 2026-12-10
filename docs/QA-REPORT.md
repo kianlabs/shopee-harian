@@ -69,3 +69,17 @@ Bukti lokal terdapat di `.harian-evidence/qa/before/` dan `.harian-evidence/qa/a
 ## Revisi navigasi kategori
 
 Build revisi tetap 117 halaman dan 87 URL sitemap. Audit statis memeriksa 2.765 referensi internal serta 141 kemunculan tautan affiliate. Playwright memverifikasi jumlah produk di delapan subkategori, tautan kategori di beranda, filter Dekorasi dan Tas, serta rute lama di layar 390 dan 1440 piksel. Skor Lighthouse di atas berasal dari kandidat sebelum perubahan navigasi kategori.
+
+## Stabilitas halaman pencarian
+
+Pengukuran Lighthouse mobile 11 Desember 2026 pada preview lokal menemukan satu pergeseran letak utama pada pencarian. Formulir yang baru ditampilkan oleh JavaScript mendorong grid hasil ke bawah. Revisi menampilkan formulir saat HTML dirender dan mempertahankan urutan kartu bila hasil sudah berada pada posisi yang tepat.
+
+| Halaman | Performance | Accessibility | LCP | CLS |
+| --- | ---: | ---: | ---: | ---: |
+| Beranda pada revisi kategori | 100 | 100 | 1,80 dtk | 0 |
+| Home Living pada revisi kategori | 100 | 100 | 1,51 dtk | 0 |
+| Pencarian sebelum perbaikan | 82 | 99 | 0,75 dtk | 0,370 |
+| Pencarian setelah perbaikan | 100 | 100 | 0,75 dtk | 0 |
+| Pencarian dengan filter Dekorasi setelah perbaikan | 100 | 100 | 0,75 dtk | 0 |
+
+Hasil laboratorium ada di `.harian-evidence/performance/`. Rute pencarian tetap memakai `noindex, follow` agar URL filter tidak muncul dalam indeks. Regresi browser mencakup formulir yang sudah terlihat sebelum skrip selesai dimuat dan katalog yang tetap tersedia ketika JavaScript dimatikan.
