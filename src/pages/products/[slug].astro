@@ -24,11 +24,11 @@ const structured = {'@context':'https://schema.org','@type':'Product', name:prod
   pageType="product" category={product.category} productId={product.id} jsonLd={structured}>
   <div class="wrap page">
     <Breadcrumbs items={[{label:category, href:'/' + product.category + '/'}, {label:product.name}]} />
-    <div class="split">
-      <div class="detail-photo">
+    <div class:list={[{split: product.images.length}]}>
+      {product.images.length > 0 && <div class="detail-photo">
         <Picture media={product.images[0]} alt={product.name} priority ratio="5/4" />
         {product.images.length > 1 && <div class="gallery">{product.images.slice(1).map((media) => <Picture media={media} alt={product.name} />)}</div>}
-      </div>
+      </div>}
       <div class="page-lead">
         <p class="meta">{category} / {subcategoryName(product.category, product.subcategory)}</p>
         <h1>{product.name}</h1>

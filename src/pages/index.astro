@@ -31,7 +31,7 @@ const budget = products.filter(({referencePrice}) => referencePrice && !referenc
     </div>
     <div class="hero-visual">
       <a href={url('/home-living/')} aria-label="Jelajahi Home Living, ilustrasi AI"><Picture media={kitchen} alt={kitchen.alt} priority ratio="6/5" /></a>
-      {look && <a class="hero-inset" href={entryHref(look)} aria-label={look.title + (look.hero?.aiModified ? ", ilustrasi AI" : "")}>
+      {look?.hero && <a class="hero-inset" href={entryHref(look)} aria-label={look.title + (look.hero?.aiModified ? ", ilustrasi AI" : "")}>
         <Picture media={look.hero} decorative ratio="4/5" sizes="(max-width: 680px) 31vw, 16vw" />
       </a>}
     </div>

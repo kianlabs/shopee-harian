@@ -1,15 +1,14 @@
 ---
-import { categories, entryHref, entryLabels, productsFor, type Entry } from '../domain/site';
+import { entryHref, entryLabels, productsFor, type Entry } from '../domain/site';
 import Picture from './Picture.astro';
 import Choices from './Choices.astro';
 interface Props {entry: Entry}
 const {entry} = Astro.props;
-const image = entry.hero ?? productsFor(entry.productIds)[0]?.images[0] ??
-  categories[entry.category as keyof typeof categories]?.image;
+const image = entry.hero ?? productsFor(entry.productIds)[0]?.images[0];
 ---
-<article class="editorial-card">
+<article class:list={['editorial-card', {'text-card': !image}]}>
   <a class="card-link" href={entryHref(entry)}>
-    <Picture media={image} decorative ratio={entry.type === 'lookbook' ? '4/5' : '3/2'} />
+    {image && <Picture media={image} decorative ratio={entry.type === 'lookbook' ? '4/5' : '3/2'} />}
     <div class="card-body">
       <p class="meta">{entryLabels[entry.type]}{entry.occasion && ' / ' + entry.occasion}</p>
       <h3>{entry.title}</h3>

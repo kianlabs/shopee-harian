@@ -162,3 +162,6 @@ button:disabled { opacity: .6; cursor: default; }
   .table-scroll-cue { display: block; }
 }
 .picture:has(img:not([hidden])) .picture-fallback { display: none; }
+
+.text-card { padding-inline: clamp(10px, 1.6vw, 20px); border: 1px solid var(--rule); background: var(--surface); align-self: stretch; }
+.text-card .card-body { overflow-wrap: anywhere; }

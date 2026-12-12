@@ -1,10 +1,12 @@
 import data from '../data/site.json';
+import { hasPublicationRights } from './media.mjs';
 import { withBase } from '../utils/paths';
 
 export interface Media {
   path: string;
   source: string;
   rights: 'pending' | 'licensed' | 'owned';
+  rightsEvidence?: string;
   alt?: string;
   aiModified?: boolean;
 }
@@ -66,11 +68,14 @@ export const products = (data.products as Product[])
   .filter(({status}) => status === 'published')
   .map((product) => ({
     ...product,
+    images: product.images.filter(hasPublicationRights),
     subcategory: product.category === 'home-living'
       ? homeBrowseGroups.get(product.id) ?? product.subcategory
       : product.subcategory,
   }));
-export const entries = (data.content as Entry[]).filter(({ status }) => status === 'published');
+export const entries = (data.content as Entry[])
+  .filter(({status}) => status === 'published')
+  .map((entry) => ({...entry, hero: hasPublicationRights(entry.hero) ? entry.hero : undefined}));
 interface Category {
   name: string;
   title: string;
@@ -80,7 +85,9 @@ interface Category {
 }
 const expandedCategories = (data as {categories?: Record<string, Category & {status: string}>}).categories ?? {};
 export const categories: Record<string, Category> = {
-  ...Object.fromEntries(Object.entries(expandedCategories).filter(([, value]) => value.status === 'published')),
+  ...Object.fromEntries(Object.entries(expandedCategories)
+    .filter(([, value]) => value.status === 'published')
+    .map(([key, value]) => [key, {...value, image: hasPublicationRights(value.image) ? value.image : undefined}])),
   'home-living': {
     name: 'Home Living', title: 'Ruang yang bekerja untukmu.',
     description: 'Peralatan dapur, penyimpanan, dekorasi, dan perlengkapan bersih-bersih untuk rumah sehari-hari.',

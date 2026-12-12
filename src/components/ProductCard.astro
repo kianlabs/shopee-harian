@@ -6,9 +6,9 @@ import BuyButton from './BuyButton.astro';
 interface Props {product: Product; shop?: boolean; offer?: boolean; position?: string; contentId?: string}
 const {product, shop = false, offer = false, position = "detail", contentId} = Astro.props;
 ---
-<article class="product-card">
+<article class:list={['product-card', {'text-card': !product.images.length}]}>
   <a class="card-link" href={productHref(product)}>
-    <Picture media={product.images[0]} alt={product.name} decorative ratio="1/1" />
+    {product.images[0] && <Picture media={product.images[0]} alt={product.name} decorative ratio="1/1" />}
     <div class="card-body">
       <p class="meta">{categoryName(product.category)} / {subcategoryName(product.category, product.subcategory)}</p>
       <h3>{product.name}</h3>

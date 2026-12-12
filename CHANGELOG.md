@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-rc.2
+
+- Kandidat produksi hanya menerbitkan aset yang haknya tercatat. Kartu produk dan lookbook dapat ditelusuri dalam tampilan teks saat foto masih tertunda.
+- Navigasi kategori ditata ulang dan hasil pencarian stabil saat formulir dimuat.
+
 ## 1.0.0-rc.1
 
 - Unified Home Living dan Fashion dengan satu katalog, pencarian, dan pipeline statis.

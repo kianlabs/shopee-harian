@@ -19,7 +19,7 @@ const stories = entries.filter((entry) => entry.category === category);
 <BaseLayout title={info.name} description={info.description} category={category} pageType="category" ogImage={info.image?.path}>
   <div class="wrap page">
     <Breadcrumbs items={[{label: info.name}]} />
-    <div class="split">
+    <div class:list={[{split: info.image}]}>
       <div class="page-lead">
         <p class="meta">{info.name}</p>
         <h1>{info.title}</h1>
@@ -27,7 +27,7 @@ const stories = entries.filter((entry) => entry.category === category);
         <SubcategoryLinks category={category} groups={groups} />
         <a class="button" href={categorySearchHref(category)}>Lihat semua {productCount} produk</a>
       </div>
-      <Picture media={info.image} alt={info.name} priority ratio="7/4" />
+      {info.image && <Picture media={info.image} alt={info.name} priority ratio="7/4" />}
     </div>
     {groups.map(({key, label, items}) => <section class="section category-products" aria-labelledby={'heading-' + key}>
       <div class="section-head"><h2 id={'heading-' + key}>{label}</h2>

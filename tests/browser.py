@@ -131,8 +131,8 @@ def editorial_flows(page, base):
     expect(page.get_by_role("heading", name="Shop the Look", exact=True)).to_be_visible()
     expect(page.locator('a[rel~="sponsored"]').first).to_be_visible()
     pinterest = page.get_by_role("link", name="Simpan ke Pinterest")
-    assert "pinterest.com/pin/create/button" in pinterest.get_attribute("href")
-    expect(page.get_by_text("Ilustrasi AI").first).to_be_visible()
+    expect(pinterest).to_have_count(0)
+    expect(page.locator("main img")).to_have_count(0)
 
     visit(page, base + PAGES["guide"])
     expect(page.get_by_role("heading", name="Memilih stoples untuk dapur kecil")).to_be_visible()
@@ -313,7 +313,7 @@ def analytics_flow(browser, base):
     for label, interactions in (
         ("home-living", ()), ("product", ('main [data-track="affiliate_click"]', 'main [data-favorite]')),
         ("search", ()), ("comparison", ()), ("guide", ()), ("collection", ()),
-        ("lookbook", ('main [data-track="shop_the_look_click"]', 'main [data-track="pinterest_share"]')),
+        ("lookbook", ('main [data-track="shop_the_look_click"]',)),
     ):
         route = PAGES[label]
         if label == "search":
@@ -326,7 +326,7 @@ def analytics_flow(browser, base):
     expected = {
         "page_view", "category_view", "product_view", "search", "filter_applied",
         "affiliate_click", "comparison_view", "lookbook_view", "shop_the_look_click",
-        "buying_guide_view", "collection_view", "favorite_added", "pinterest_share",
+        "buying_guide_view", "collection_view", "favorite_added",
     }
     assert expected <= events, f"Missing analytics events: {expected - events}"
     assert any(event.get("productId") == "bostanten-emma-bag" and event.get("marketplace") == "Shopee"

@@ -62,10 +62,11 @@ def route_for(path, dist, base):
 
 def check_artifact(dist, site, base):
     origin = urlsplit(site)
-    pages = {
-        route_for(path, dist, base): Page(path.read_text(encoding="utf-8"))
+    html_by_route = {
+        route_for(path, dist, base): path.read_text(encoding="utf-8")
         for path in dist.rglob("*.html")
     }
+    pages = {route: Page(html) for route, html in html_by_route.items()}
     assert pages, f"No HTML was generated in {dist}"
     issues = []
     titles = {}
@@ -89,6 +90,8 @@ def check_artifact(dist, site, base):
                 issues.append(f"{route} and {titles[page.title]} share title {page.title}")
             titles[page.title] = route
         references = list(page.links)
+        if og_image := page.documents.get("og:image"):
+            references.append(og_image)
         redirect = page.documents.get("refresh") or ""
         if target := re.search(r"url=(.+)", redirect, re.IGNORECASE):
             references.append(target.group(1).strip(" '\""))
@@ -127,6 +130,26 @@ def check_artifact(dist, site, base):
         issues.append("robots.txt does not advertise sitemap-index.xml")
 
     snapshot = json.loads(Path("src/data/site.json").read_text(encoding="utf-8"))
+    media = [image for product in snapshot["products"] for image in product["images"]]
+    media += [entry["hero"] for entry in snapshot["content"] if entry.get("hero")]
+    media += [category["image"] for category in snapshot.get("categories", {}).values() if category.get("image")]
+    variants = json.loads(Path("src/data/responsive-images.json").read_text(encoding="utf-8"))
+    approved = {image["path"] for image in media if image["rights"] == "owned" or (
+        image["rights"] == "licensed" and image.get("rightsEvidence")
+    )}
+    pending = {image["path"] for image in media} - approved
+    pending.update(path for source in pending.copy() for path in variants.get(source, {}).values())
+    public_images = Path("public/images")
+    archived = {"/images/" + file.relative_to(public_images).as_posix() for file in public_images.rglob("*.jpg")}
+    covered = approved | {path for source in approved for path in variants.get(source, {}).values()}
+    prohibited = pending | (archived - covered)
+    for pathname in sorted(prohibited):
+        if pathname.startswith("/images/") and (dist / pathname.lstrip("/")).exists():
+            issues.append(f"Uncleared image is packaged: {pathname}")
+        for route, html in html_by_route.items():
+            if pathname in unquote(html):
+                issues.append(f"{route} references uncleared image {pathname}")
+
     for product in snapshot["products"]:
         if product["status"] != "published":
             continue

@@ -83,3 +83,11 @@ Pengukuran Lighthouse mobile 11 Desember 2026 pada preview lokal menemukan satu 
 | Pencarian dengan filter Dekorasi setelah perbaikan | 100 | 100 | 0,75 dtk | 0 |
 
 Hasil laboratorium ada di `.harian-evidence/performance/`. Rute pencarian tetap memakai `noindex, follow` agar URL filter tidak muncul dalam indeks. Regresi browser mencakup formulir yang sudah terlihat sebelum skrip selesai dimuat dan katalog yang tetap tersedia ketika JavaScript dimatikan.
+
+## Kandidat produksi 1.0.0-rc.2
+
+Pengujian ulang 12 Desember 2026 memeriksa 117 halaman, 87 URL sitemap, 2.292 referensi internal, dan 141 kemunculan tautan affiliate. Pemeriksaan artefak memvalidasi bahwa gambar yang masih tertunda tidak ikut dikemas atau direferensikan dalam halaman, termasuk metadata. URL foto produk lama yang disampel mengembalikan 404 dan ilustrasi dapur mengembalikan 200. Rekonsiliasi 58 tautan sumber dan enam lookbook lulus.
+
+Playwright lulus pada 80 kombinasi halaman dan viewport dan axe melaporkan nol temuan dari 20 pemindaian. Dua belas event analitik yang muncul di build tercatat. Berbagi Pinterest untuk lookbook menunggu gambar dengan hak terverifikasi. Artefak produksi memakai kartu teks saat foto produk belum tersedia.
+
+Lighthouse mobile memberi beranda 100 pada Performance, Accessibility, Best Practices, dan SEO, dengan LCP 1,50 detik dan CLS 0. Pencarian mendapat 100 pada tiga kategori pertama, LCP 0,75 detik, dan CLS 0. Pencarian tetap memakai `noindex` untuk mencegah URL filter masuk indeks. Hasil ini berasal dari pengujian laboratorium lokal.

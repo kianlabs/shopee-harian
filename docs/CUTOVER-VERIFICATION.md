@@ -1,6 +1,6 @@
 # Verifikasi sebelum cutover
 
-Audit 11 Desember 2026. Status produksi **PARTIAL**. Sumber yang diperiksa mencakup kedua histori Git, snapshot Harian, catatan produk lokal, dan sumber resmi Shopee. Pemeriksaan ini berlaku untuk kandidat saat audit.
+Audit awal 11 Desember 2026. Kandidat produksi memakai aset yang haknya siap dipublikasikan. Verifikasi kanal Shopee dan persetujuan cutover masih tertunda. Sumber yang diperiksa mencakup kedua histori Git, snapshot Harian, catatan produk lokal, dan sumber resmi Shopee. Pemeriksaan ini berlaku untuk kandidat saat audit.
 
 ## Hak gambar
 
@@ -11,7 +11,7 @@ Audit 11 Desember 2026. Status produksi **PARTIAL**. Sumber yang diperiksa menca
 | Visual lookbook Fashion | 6 | Ditandai sebagai visual yang dimodifikasi dengan AI. Bukti hak atas bahan sumber dan hasil akhir belum ditemukan. |
 | Foto kategori Fashion lama | 5 | Dipertahankan di URL aset lama. Hak publikasi belum bisa dikonfirmasi. |
 
-Totalnya **64 aset sumber aktif dan 5 aset arsip masih berstatus tertunda**. Versi WebP mengikuti status foto asal. Ilustrasi dapur editorial dibuat untuk Harian dalam proyek ini dan diberi label AI. Ilustrasi itu berada di luar inventaris gambar sumber.
+Totalnya **64 aset sumber aktif dan 5 aset arsip masih berstatus tertunda**. Versi WebP mengikuti status foto asal. Seluruh aset sumber tersebut dikeluarkan dari build produksi, termasuk jalur lama dan metadata. Ilustrasi dapur editorial dibuat untuk Harian dalam proyek ini dan diberi label AI. Ilustrasi itu berada di luar inventaris gambar sumber.
 
 Ketentuan Affiliate memberi lisensi terbatas atas tautan peserta. Bukti yang ditelusuri tidak menunjukkan bahwa foto katalog atau kandidat turunan WebP disediakan untuk publikasi di situs Harian. Untuk setiap aset atau kelompok aset yang tercakup jelas, bukti yang bisa diperiksa berupa catatan penyerahan dari program untuk media yang disetujui, izin pemegang hak yang mencakup penggunaan di situs, atau catatan pembuatan aset milik sendiri. Simpan bukti privat di tempat yang dapat diakses pemilik dan gunakan referensi yang sesuai saat memperbarui status katalog. Jika bukti tetap tidak tersedia, gunakan pengganti yang haknya jelas atau keluarkan aset tersebut dari artefak produksi, termasuk dari metadata berbagi dan rute aset lama. [Ketentuan Affiliate Shopee](https://help.shopee.co.id/portal/4/article/71217-Syarat-dan-Ketentuan-Program-Afiliasi-Shopee-untuk-Individu) · [Syarat Layanan Shopee](https://help.shopee.co.id/portal/4/article/71187-Syarat-Layanan-Shopee)
 
