@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import EditorialCard from './EditorialCard.astro';
+import { entryBudget, type Entry } from '../domain/site';
+
+interface Props {
+  title: string;
+  description: string;
+  selection: Entry[];
+  kind: 'guide' | 'lookbook' | 'collection';
+}
+const { title, description, selection, kind } = Astro.props;
+const label = { guide:'panduan', lookbook:'lookbook', collection:'koleksi' }[kind];
+const filterable = kind === 'lookbook';
+const options = (values: string[]) => [...new Set(values.filter(Boolean))].sort((a,b) => a.localeCompare(b, 'id'));
+const occasions = options(selection.flatMap(({occasion}) => occasion?.split(' & ') ?? []));
+const styles = options(selection.map(({style}) => style ?? ''));
+---
+<BaseLayout title={title} description={description} pageType={kind + '_index'} ogImage={selection[0]?.hero?.path}>
+  <div class="wrap page">
+    <Breadcrumbs items={[{label:title}]} />
+    <div class="page-lead"><h1>{title}</h1><p>{description}</p></div>
+    {filterable && <form class="filters" data-lookbook-filters hidden>
+      <label for="lookbook-occasion">Kesempatan
+        <select name="occasion" id="lookbook-occasion">
+          <option value="">Semua kesempatan</option>
+          {occasions.map((item) => <option>{item}</option>)}
+        </select>
+      </label>
+      <label for="lookbook-style">Gaya
+        <select name="style" id="lookbook-style">
+          <option value="">Semua gaya</option>
+          {styles.map((item) => <option>{item}</option>)}
+        </select>
+      </label>
+      <label for="lookbook-max">Budget maksimal
+        <input type="number" inputmode="numeric" name="max" id="lookbook-max" min="1" step="1" max="999999999" placeholder="Mis. 300000" />
+      </label>
+      <div class="actions"><button class="button" type="submit">Terapkan</button><button class="text-button" type="reset">Reset filter</button></div>
+    </form>}
+    {filterable && <p class="result-count" data-look-count role="status">{selection.length} {label}</p>}
+    <div class="grid">
+      {selection.map((entry) => <div class="editorial-result" data-lookbook={filterable ? '' : undefined}
+        data-occasion={entry.occasion} data-style={entry.style} data-budget={entryBudget(entry) ?? undefined}>
+        <EditorialCard entry={entry} />
+      </div>)}
+    </div>
+    <p class="empty" data-look-empty hidden={selection.length > 0}>Belum ada {label} yang cocok. Coba ubah atau reset filter.</p>
+  </div>
+</BaseLayout>
+
+<script>
+  import { initializeLookbookFilters } from '../client/lookbook-filters';
+  initializeLookbookFilters();
+</script>

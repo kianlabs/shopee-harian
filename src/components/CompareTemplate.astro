@@ -1,0 +1,14 @@
+---
+import BuyButton from './BuyButton.astro';
+import { comparisonGroup, priceLabel, productHref, subcategoryName, type Product } from '../domain/site';
+interface Props {product: Product}
+const { product } = Astro.props;
+---
+<template data-product={product.id} data-group={comparisonGroup(product)}
+      data-price={product.referencePrice ? priceLabel(product.referencePrice) : undefined} data-date={product.referencePrice?.checkedAt}
+      data-subcategory={subcategoryName(product.category, product.subcategory)}
+      data-specifications={JSON.stringify(product.specifications ?? {})}>
+      <a data-product-link href={productHref(product)}>{product.name}</a>
+      <button class="text-button" type="button" data-remove={product.id}>Hapus</button>
+      <div data-product-offer><BuyButton product={product} position="comparison" /></div>
+    </template>

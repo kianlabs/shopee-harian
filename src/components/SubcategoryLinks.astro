@@ -1,0 +1,20 @@
+---
+import { categoryName, categorySearchHref, type subcategoryGroups } from '../domain/site';
+interface Props { category: string; groups: ReturnType<typeof subcategoryGroups> }
+const { category, groups } = Astro.props;
+---
+<nav aria-label={'Subkategori ' + categoryName(category)}>
+  <ul class="subcategory-links">
+    {groups.map(({key, label, items}) => <li>
+      <a href={categorySearchHref(category, key)}><span>{label}</span><span class="subcategory-count">{items.length}<span class="visually-hidden"> produk</span></span></a>
+    </li>)}
+  </ul>
+</nav>
+
+<style>
+  ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; list-style: none; padding: 0; margin: 0; }
+  li { min-width: 0; border-top: 1px solid var(--rule); }
+  a { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 6px; text-decoration: none; font-size: .91rem; font-weight: 620; }
+  a:hover > span:first-child { text-decoration: underline; }
+  .subcategory-count { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+</style>

@@ -1,0 +1,32 @@
+---
+import Picture from './Picture.astro';
+import SubcategoryLinks from './SubcategoryLinks.astro';
+import { activeCategories, subcategoryGroups } from '../domain/site';
+import { withBase } from '../utils/paths';
+---
+<section class="wrap section" aria-labelledby="directory-title">
+  <div class="section-head"><h2 id="directory-title">Jelajahi kategori</h2></div>
+  <div class="category-directory">
+    {activeCategories.map(([key, category]) => <article class="directory-card">
+      <div class="directory-body">
+        <h3><a href={withBase('/' + key + '/')}>{category.name}</a></h3>
+        <p>{category.description}</p>
+        <SubcategoryLinks category={key} groups={subcategoryGroups(key)} />
+      </div>
+      {category.image && <Picture media={category.image} decorative ratio="8/3" />}
+    </article>)}
+  </div>
+</section>
+
+<style>
+  .category-directory { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.2vw, 30px); }
+  .directory-card { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--rule); background: var(--surface); }
+  .directory-card :global(.picture) { --position: 50% 20%; margin-top: auto; }
+  .directory-body { display: grid; gap: 10px; padding: clamp(14px, 2.5vw, 29px); }
+  h3 { font-size: clamp(1.55rem, 2.8vw, 2.55rem); }
+  h3 a { display: inline-flex; min-height: 44px; align-items: center; text-decoration-thickness: 1px; }
+  p { color: var(--muted); max-width: 64ch; }
+  @media (max-width: 680px) {
+    .category-directory { grid-template-columns: 1fr; }
+  }
+</style>

@@ -1,0 +1,7 @@
+---
+const { id, compare, category, kind } = Astro.props;
+---
+<div class="choices">
+  <button class="text-button" type="button" data-favorite={id} data-category={category} data-kind={kind} aria-pressed="false" hidden>Simpan</button>
+  {compare && <button class="text-button" type="button" data-compare={id} data-group={compare} aria-pressed="false" hidden>Bandingkan</button>}
+</div>

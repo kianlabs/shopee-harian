@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Picture from '../components/Picture.astro';
+import ProductCard from '../components/ProductCard.astro';
+import EditorialCard from '../components/EditorialCard.astro';
+import SubcategoryLinks from '../components/SubcategoryLinks.astro';
+import { activeCategories, categorySearchHref, entries, products, subcategoryGroups } from '../domain/site';
+
+export function getStaticPaths() {
+  return activeCategories.map(([category, info]) => ({params: {category}, props: {info}}));
+}
+const { category } = Astro.params;
+const { info } = Astro.props;
+const groups = subcategoryGroups(category);
+const productCount = products.filter((product) => product.category === category).length;
+const stories = entries.filter((entry) => entry.category === category);
+---
+<BaseLayout title={info.name} description={info.description} category={category} pageType="category" ogImage={info.image?.path}>
+  <div class="wrap page">
+    <Breadcrumbs items={[{label: info.name}]} />
+    <div class:list={[{split: info.image}]}>
+      <div class="page-lead">
+        <p class="meta">{info.name}</p>
+        <h1>{info.title}</h1>
+        <p>{info.description}</p>
+        <SubcategoryLinks category={category} groups={groups} />
+        <a class="button" href={categorySearchHref(category)}>Lihat semua {productCount} produk</a>
+      </div>
+      {info.image && <Picture media={info.image} alt={info.name} priority ratio="7/4" />}
+    </div>
+    {groups.map(({key, label, items}) => <section class="section category-products" aria-labelledby={'heading-' + key}>
+      <div class="section-head"><h2 id={'heading-' + key}>{label}</h2>
+        <a href={categorySearchHref(category, key)}>Lihat {items.length} produk {label}</a>
+      </div>
+      <div class="grid four">{items.slice(0, 4).map((product) => <ProductCard product={product} />)}</div>
+    </section>)}
+    <section class="section" aria-labelledby="category-editorial">
+      <div class="section-head"><h2 id="category-editorial">Panduan & inspirasi</h2></div>
+      <div class="grid">{stories.map((entry) => <EditorialCard entry={entry} />)}</div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-lead :global(nav) { width: 100%; max-width: 28rem; }
+  .category-products { border-bottom: 1px solid var(--rule); padding-bottom: clamp(28px, 5vw, 65px); }
+  .category-products + .section { padding-top: clamp(25px, 5vw, 55px); }
+</style>

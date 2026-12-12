@@ -1,0 +1,2803 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "id": "P-28007581-1702781107",
+      "slug": "p-28007581-1702781107",
+      "name": "Kikkoman Soy Sauce Dispenser 150ml",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 24000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 3046,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/28007581/1702781107",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/055da18c236ef09887c8c8a0140b1a7c",
+          "source": "https://down-id.img.susercontent.com/file/055da18c236ef09887c8c8a0140b1a7c",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F28007581%2F1702781107?&affiliate_id=11369851901&sub_id=threadsdapur20261116----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-369346857-24388789494",
+      "slug": "p-369346857-24388789494",
+      "name": "ECOCO Cup Washing Brush",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "sikat",
+      "referencePrice": {
+        "amount": 64600,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 1692,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/369346857/24388789494",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7rbk0-mazgmd82ty3a2d",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7rbk0-mazgmd82ty3a2d",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F369346857%2F24388789494?&affiliate_id=11369851901&sub_id=threadsdapurecocobrush20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-369346857-28802844749",
+      "slug": "p-369346857-28802844749",
+      "name": "ECOCO Panda Spons",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 21000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 2707,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/369346857/28802844749",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-8224o-mjf41ab1bwuff5",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-8224o-mjf41ab1bwuff5",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F369346857%2F28802844749?&affiliate_id=11369851901&sub_id=threadsdapurecocopanda20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1223910013-28725037276",
+      "slug": "p-1223910013-28725037276",
+      "name": "Kotak Penyimpanan Es Portabel",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "kotak-penyimpanan",
+      "referencePrice": {
+        "amount": 52268,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 468,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1223910013/28725037276",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7rbk9-m8jtsfgsmtbhf1",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7rbk9-m8jtsfgsmtbhf1",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1223910013%2F28725037276?&affiliate_id=11369851901&sub_id=threadsdapurkotakes20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1238205784-28976666458",
+      "slug": "p-1238205784-28976666458",
+      "name": "ZuoShu Keset Dapur 2in1",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "keset",
+      "referencePrice": {
+        "amount": 47000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 18292,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1238205784/28976666458",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7rbkd-m6p1xrcxhs4t1c",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7rbkd-m6p1xrcxhs4t1c",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1238205784%2F28976666458?&affiliate_id=11369851901&sub_id=threadsdapurzuoshukeset20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-880385908-25472161717",
+      "slug": "p-880385908-25472161717",
+      "name": "Pplus Pisau Dapur Diamond 6 in 1",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "pisau",
+      "referencePrice": {
+        "amount": 75991,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 6640,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/880385908/25472161717",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7r98q-ltmcsrhazb3q7a",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7r98q-ltmcsrhazb3q7a",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F880385908%2F25472161717?&affiliate_id=11369851901&sub_id=threadsdapurppluspisau20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-180236290-15712309640",
+      "slug": "p-180236290-15712309640",
+      "name": "APEN Pengasah Pisau 3 Slot",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 26541,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 710,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/180236290/15712309640",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7r98q-lw166bxhi8tq7f",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7r98q-lw166bxhi8tq7f",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F180236290%2F15712309640?&affiliate_id=11369851901&sub_id=threadsdapurapenasah20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1810281877-45966572858",
+      "slug": "p-1810281877-45966572858",
+      "name": "EASLIVVO Timbangan Dapur 5KG",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 46558,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1810281877/45966572858",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81zte-ms9cavhhgtu0de",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81zte-ms9cavhhgtu0de",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1810281877%2F45966572858?&affiliate_id=11369851901&sub_id=threadsdapureaslivvo20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-98067439-24336370142",
+      "slug": "p-98067439-24336370142",
+      "name": "Greenland Tudung Saji 4 Susun",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": null,
+      "sourceUrl": "https://shopee.co.id/product/98067439/24336370142",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7ra0r-mbx9iz0lo1nb5b",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7ra0r-mbx9iz0lo1nb5b",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F98067439%2F24336370142?&affiliate_id=11369851901&sub_id=threadsdapurgreenland20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-295869807-17389750862",
+      "slug": "p-295869807-17389750862",
+      "name": "Oxihom Keranjang Roda Dapur",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 32900,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 1140,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/295869807/17389750862",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/sg-11134201-22110-5r710d6aswjv34",
+          "source": "https://down-id.img.susercontent.com/file/sg-11134201-22110-5r710d6aswjv34",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F295869807%2F17389750862?&affiliate_id=11369851901&sub_id=threadsdapuroxihom20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1623329695-46756822777",
+      "slug": "p-1623329695-46756822777",
+      "name": "10pcs Pisau Dapur Serbaguna",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "pisau",
+      "referencePrice": {
+        "amount": 30688,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 8781,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1623329695/46756822777",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-822wn-mlgdlbysge8136",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-822wn-mlgdlbysge8136",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1623329695%2F46756822777?&affiliate_id=11369851901&sub_id=threadsdapurpisau10pcs20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1708500045-46310733956",
+      "slug": "p-1708500045-46310733956",
+      "name": "Keset Dapur Anti Slip 2 in 1",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "keset",
+      "referencePrice": {
+        "amount": 38800,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 2356,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1708500045/46310733956",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztc-mtervby39q8255",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztc-mtervby39q8255",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1708500045%2F46310733956?&affiliate_id=11369851901&sub_id=threadsdapurkesetantislip20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1043883019-27672762637",
+      "slug": "p-1043883019-27672762637",
+      "name": "YESALL Rak Dapur Serbaguna",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 72900,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 4452,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1043883019/27672762637",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7rase-m4ogs6l3egeicb",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7rase-m4ogs6l3egeicb",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1043883019%2F27672762637?&affiliate_id=11369851901&sub_id=threadsdapuryesallrak20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-3417517-24629851778",
+      "slug": "p-3417517-24629851778",
+      "name": "POLKI Kitchen Cleaner",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "cairan-pembersih",
+      "referencePrice": {
+        "amount": 75000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 17324,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/3417517/24629851778",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-mqh58mzarz0r74",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-mqh58mzarz0r74",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3417517%2F24629851778?&affiliate_id=11369851901&sub_id=threadsdapurpolki20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-183735737-18729874525",
+      "slug": "p-183735737-18729874525",
+      "name": "Rak Panci Susun 3 Tingkat",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "rak-panci",
+      "referencePrice": {
+        "amount": 56999,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 5000,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/183735737/18729874525",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134201-81ztd-mrp73yptcglh3f",
+          "source": "https://down-id.img.susercontent.com/file/id-11134201-81ztd-mrp73yptcglh3f",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F183735737%2F18729874525?&affiliate_id=11369851901&sub_id=threadsdapurrakpanci20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-440963114-57369453997",
+      "slug": "p-440963114-57369453997",
+      "name": "SAMONO Pompa Galon Lipat",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 35399,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 2229,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/440963114/57369453997",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztp-muh8dotbf5dw85",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztp-muh8dotbf5dw85",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F440963114%2F57369453997?&affiliate_id=11369851901&sub_id=threadsdapursamono20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-160292236-21486502846",
+      "slug": "p-160292236-21486502846",
+      "name": "Waffle Maker Mini Anti Lengket",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 89999,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 10663,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/160292236/21486502846",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7r98v-lokj3vvlim87d6",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7r98v-lokj3vvlim87d6",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F160292236%2F21486502846?&affiliate_id=11369851901&sub_id=threadsdapurwaffle20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1618468630-41918355288",
+      "slug": "p-1618468630-41918355288",
+      "name": "Qiek Deep Fryer 4 in 1",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 69000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 7902,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1618468630/41918355288",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-822ws-mpbsz1hgtvcw12",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-822ws-mpbsz1hgtvcw12",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1618468630%2F41918355288?&affiliate_id=11369851901&sub_id=threadsdapurqiek20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-21738068-25602903412",
+      "slug": "p-21738068-25602903412",
+      "name": "WARS Rak Dapur Panci Wajan",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "rak-panci",
+      "referencePrice": {
+        "amount": 114800,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 1581,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/21738068/25602903412",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-mu4daty6ig3sfc",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-mu4daty6ig3sfc",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21738068%2F25602903412?&affiliate_id=11369851901&sub_id=threadsdapurwarsrak20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1106667928-26554171111",
+      "slug": "p-1106667928-26554171111",
+      "name": "Karpet Ruang Tamu 120x180",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 171875,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 1541,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1106667928/26554171111",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81zth-mt7le95cwkjo14",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81zth-mt7le95cwkjo14",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1106667928%2F26554171111?&affiliate_id=11369851901&sub_id=threadsdapurkarpet20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1542975957-42372695695",
+      "slug": "p-1542975957-42372695695",
+      "name": "Standing Mirror Oval 30x120",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "cermin",
+      "referencePrice": {
+        "amount": 121103,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 399,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1542975957/42372695695",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mfdvkf4eyosud1",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mfdvkf4eyosud1",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1542975957%2F42372695695?&affiliate_id=11369851901&sub_id=threadsdapurmirroroval20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-857136196-25765272260",
+      "slug": "p-857136196-25765272260",
+      "name": "Aescrafy Cermin Frame Bulat",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "cermin",
+      "referencePrice": {
+        "amount": 117228,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 2936,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/857136196/25765272260",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-8224r-mi5x7q02bsoxbe",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-8224r-mi5x7q02bsoxbe",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F857136196%2F25765272260?&affiliate_id=11369851901&sub_id=threadsdapuraescrafy20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-369346857-8465804692",
+      "slug": "p-369346857-8465804692",
+      "name": "ECOCO Natural Wheat Straw Cutting Board",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "talenan",
+      "referencePrice": {
+        "amount": 96000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 1052,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/369346857/8465804692",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-8224w-mjgo4tr05gqraf",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-8224w-mjgo4tr05gqraf",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F369346857%2F8465804692?&affiliate_id=11369851901&sub_id=threadsdapurecocotalenan20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-507937691-42705983156",
+      "slug": "p-507937691-42705983156",
+      "name": "One Two Cups Gelas Ukur BR10",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "gelas-ukur",
+      "referencePrice": {
+        "amount": 13900,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 3340,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/507937691/42705983156",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7ra0t-mbvvb5dyfsd39f",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7ra0t-mbvvb5dyfsd39f",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F507937691%2F42705983156?&affiliate_id=11369851901&sub_id=threadsdapurgelasbr1020261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-507937691-42126532624",
+      "slug": "p-507937691-42126532624",
+      "name": "One Two Cups Gelas Ukur B4",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "gelas-ukur",
+      "referencePrice": {
+        "amount": 10900,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 1970,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/507937691/42126532624",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-82252-mhh3w6k4zksk64",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-82252-mhh3w6k4zksk64",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F507937691%2F42126532624?&affiliate_id=11369851901&sub_id=threadsdapurgelasb420261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-507937691-42068989789",
+      "slug": "p-507937691-42068989789",
+      "name": "One Two Cups Bar Mat TY3",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 27900,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 11788,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/507937691/42068989789",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81zto-mez4tnkdboy304",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81zto-mez4tnkdboy304",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F507937691%2F42068989789?&affiliate_id=11369851901&sub_id=threadsdapurbarmatty320261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-285776524-9319757413",
+      "slug": "p-285776524-9319757413",
+      "name": "GRINN LIVING Neron Glass Jar Mini",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "stoples",
+      "referencePrice": {
+        "amount": 20370,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 3550,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/285776524/9319757413",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81zto-mdy9oeobb01t36",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81zto-mdy9oeobb01t36",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F285776524%2F9319757413?&affiliate_id=11369851901&sub_id=threadsdapurgrinnneron20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-285776524-9611654445",
+      "slug": "p-285776524-9611654445",
+      "name": "GRINN LIVING Terra Jar",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "stoples",
+      "referencePrice": {
+        "amount": 28130,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 1877,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/285776524/9611654445",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81zto-mdy5yyvks07b4c",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81zto-mdy5yyvks07b4c",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F285776524%2F9611654445?&affiliate_id=11369851901&sub_id=threadsdapurgrinnterra20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-34950647-26804200859",
+      "slug": "p-34950647-26804200859",
+      "name": "Talenan Kayu Mahoni Jumbo Premium",
+      "category": "home-living",
+      "subcategory": "dapur",
+      "comparisonType": "talenan",
+      "referencePrice": {
+        "amount": 25000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 12859,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/34950647/26804200859",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7r98z-m06v5tnt1dhaec",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7r98z-m06v5tnt1dhaec",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F34950647%2F26804200859?&affiliate_id=11369851901&sub_id=threadsdapurtalenanmahoni20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-369346857-20827805557",
+      "slug": "p-369346857-20827805557",
+      "name": "ECOCO Mop Holder",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 48000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 3177,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/369346857/20827805557",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-8224s-mjf1ze24c3cw8b",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-8224s-mjf1ze24c3cw8b",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F369346857%2F20827805557?&affiliate_id=11369851901&sub_id=threadsorganizerecocomop20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-399312512-21185840186",
+      "slug": "p-399312512-21185840186",
+      "name": "Halu Gantungan Tempel HSB728",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 17990,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 5513,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/399312512/21185840186",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7r98x-lnmnx8iswhaec5",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7r98x-lnmnx8iswhaec5",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F399312512%2F21185840186?&affiliate_id=11369851901&sub_id=threadsorganizerhalugantungan20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-369346857-27680627689",
+      "slug": "p-369346857-27680627689",
+      "name": "ECOCO Medicine Organizer",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 56000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 1021,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/369346857/27680627689",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7rbk8-majd480oogjc69",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7rbk8-majd480oogjc69",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F369346857%2F27680627689?&affiliate_id=11369851901&sub_id=threadsorganizerecocomed20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-399312512-22709124846",
+      "slug": "p-399312512-22709124846",
+      "name": "Halu Tempat Tisu HSB639",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 18905,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 5993,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/399312512/22709124846",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7qul5-li1hxklj1jnye5",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7qul5-li1hxklj1jnye5",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F399312512%2F22709124846?&affiliate_id=11369851901&sub_id=threadsorganizerhalutisu20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-369346857-13699254015",
+      "slug": "p-369346857-13699254015",
+      "name": "ECOCO Simple Toothbrush Rack",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": "sikat",
+      "referencePrice": {
+        "amount": 96000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 1397,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/369346857/13699254015",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7rbk1-maazhnq056tg3a",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7rbk1-maazhnq056tg3a",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F369346857%2F13699254015?&affiliate_id=11369851901&sub_id=threadsorganizerecocorakgigi20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1001893000-22342849965",
+      "slug": "p-1001893000-22342849965",
+      "name": "ABC BEAR Kotak Bawah Tempat Tidur",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": "kotak-penyimpanan",
+      "referencePrice": {
+        "amount": 88000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 3085,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1001893000/22342849965",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7ra0k-mcr7psb9bo3c01",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7ra0k-mcr7psb9bo3c01",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1001893000%2F22342849965?&affiliate_id=11369851901&sub_id=threadsorganizerabcbearkotak20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1001893000-23851220047",
+      "slug": "p-1001893000-23851220047",
+      "name": "ABC BEAR Storage Box Lipat",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": "kotak-penyimpanan",
+      "referencePrice": {
+        "amount": 100000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 3150,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1001893000/23851220047",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7ra0p-mczsk53s8o1kdb",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7ra0p-mczsk53s8o1kdb",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1001893000%2F23851220047?&affiliate_id=11369851901&sub_id=threadsorganizerabcbearlipat20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-281272694-4851331170",
+      "slug": "p-281272694-4851331170",
+      "name": "Dejavu Kotak Make Up Acrylic HRM302",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": "kotak-penyimpanan",
+      "referencePrice": {
+        "amount": 79000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 5128,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/281272694/4851331170",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/cf62921fe9b09a2279310d1a47f2a288",
+          "source": "https://down-id.img.susercontent.com/file/cf62921fe9b09a2279310d1a47f2a288",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F281272694%2F4851331170?&affiliate_id=11369851901&sub_id=threadsorganizerdejavuhrm30220261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1076838044-27142854195",
+      "slug": "p-1076838044-27142854195",
+      "name": "FIVEVOO Rak Dokumen Kantor",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 49290,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 8300,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1076838044/27142854195",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/sg-11134201-82598-mfs0zxknxl3j66",
+          "source": "https://down-id.img.susercontent.com/file/sg-11134201-82598-mfs0zxknxl3j66",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1076838044%2F27142854195?&affiliate_id=11369851901&sub_id=threadsorganizerfivevoorak20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-513462614-41473451579",
+      "slug": "p-513462614-41473451579",
+      "name": "VOOVA Map Folder Document Organizer",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 29597,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 2638,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/513462614/41473451579",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/sg-11134201-824jc-mfncrqk4twy42a",
+          "source": "https://down-id.img.susercontent.com/file/sg-11134201-824jc-mfncrqk4twy42a",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F513462614%2F41473451579?&affiliate_id=11369851901&sub_id=threadsorganizervoovamap20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-748840701-43267048982",
+      "slug": "p-748840701-43267048982",
+      "name": "VOOVA Tas Dokumen A4",
+      "category": "home-living",
+      "subcategory": "organizer",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 25600,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 2869,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/748840701/43267048982",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-me560z80yoed84",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-me560z80yoed84",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F748840701%2F43267048982?&affiliate_id=11369851901&sub_id=threadsorganizervoovatasa420261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-773580897-25100926956",
+      "slug": "p-773580897-25100926956",
+      "name": "BONBOX Mop Stick Set BCT3505",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "pel",
+      "referencePrice": {
+        "amount": 144000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 10692,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/773580897/25100926956",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81zti-ms5f5nzph4w1b6",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81zti-ms5f5nzph4w1b6",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F773580897%2F25100926956?&affiliate_id=11369851901&sub_id=threadskebersihan20261116----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-773580897-22260777906",
+      "slug": "p-773580897-22260777906",
+      "name": "BONBOX Twist Mop BCT3903",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "pel",
+      "referencePrice": {
+        "amount": 50000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 3647,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/773580897/22260777906",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztq-ms5epduh9vd2a6",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztq-ms5epduh9vd2a6",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F773580897%2F22260777906?&affiliate_id=11369851901&sub_id=threadskebersihanbonbox390320261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-773580897-42972641388",
+      "slug": "p-773580897-42972641388",
+      "name": "BONBOX Twist Mop BCT3802",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "pel",
+      "referencePrice": {
+        "amount": 140000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17",
+        "from": true
+      },
+      "sourceReviews": {
+        "count": 3164,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/773580897/42972641388",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztk-msihocn8hjbaa4",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztk-msihocn8hjbaa4",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F773580897%2F42972641388?&affiliate_id=11369851901&sub_id=threadskebersihanbonbox380220261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-237489178-13235573862",
+      "slug": "p-237489178-13235573862",
+      "name": "Sapu Lantai dan Pengki 1 Set Kleaner",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": null,
+      "referencePrice": {
+        "amount": 91800,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 3333,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/237489178/13235573862",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-8224u-mi0znvnkjny9dd",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-8224u-mi0znvnkjny9dd",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F237489178%2F13235573862?&affiliate_id=11369851901&sub_id=threadskebersihankleanersapu20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-229515338-25258587453",
+      "slug": "p-229515338-25258587453",
+      "name": "Lap Dapur Microfiber Set 5 pcs AZKO Proclean",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "lap",
+      "referencePrice": {
+        "amount": 62000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 1183,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/229515338/25258587453",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/sg-11134201-8259o-mv0env95u3uuee",
+          "source": "https://down-id.img.susercontent.com/file/sg-11134201-8259o-mv0env95u3uuee",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F229515338%2F25258587453?&affiliate_id=11369851901&sub_id=threadskebersihanazkolap520261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-697579966-41560757587",
+      "slug": "p-697579966-41560757587",
+      "name": "Sikat Kamar Mandi 2in1 ZOLELE C4",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "sikat",
+      "referencePrice": {
+        "amount": 94000,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 2065,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/697579966/41560757587",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-822wq-mma6rpvnn11k3b",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-822wq-mma6rpvnn11k3b",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F697579966%2F41560757587?&affiliate_id=11369851901&sub_id=threadskebersihanzolelec420261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-229515338-6931996809",
+      "slug": "p-229515338-6931996809",
+      "name": "Astonish Lime Blast Spray 750 ml AZKO",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "cairan-pembersih",
+      "referencePrice": {
+        "amount": 59800,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 2871,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/229515338/6931996809",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/sg-11134201-8258m-mv0e12stlp8k00",
+          "source": "https://down-id.img.susercontent.com/file/sg-11134201-8258m-mv0e12stlp8k00",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F229515338%2F6931996809?&affiliate_id=11369851901&sub_id=threadskebersihanastonishlime20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1236550443-24132062137",
+      "slug": "p-1236550443-24132062137",
+      "name": "Sikat Lantai 3in1 freemir + Wiper",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "sikat",
+      "referencePrice": {
+        "amount": 66405,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 10504,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1236550443/24132062137",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81zth-muj34v6j38ci15",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81zth-muj34v6j38ci15",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1236550443%2F24132062137?&affiliate_id=11369851901&sub_id=threadskebersihanfreemirsikat20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-1550466057-57051208392",
+      "slug": "p-1550466057-57051208392",
+      "name": "Bubbly Bath Sabun Pembersih Kamar Mandi Wifey Project",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "cairan-pembersih",
+      "referencePrice": {
+        "amount": 74222,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 1664,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/1550466057/57051208392",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-msmbcyukjrwi45",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-81ztg-msmbcyukjrwi45",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1550466057%2F57051208392?&affiliate_id=11369851901&sub_id=threadskebersihanwifeybubbly20261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "P-170672780-4211679991",
+      "slug": "p-170672780-4211679991",
+      "name": "Lap Microfiber 40x40 CM Tebal",
+      "category": "home-living",
+      "subcategory": "kebersihan",
+      "comparisonType": "lap",
+      "referencePrice": {
+        "amount": 23500,
+        "currency": "IDR",
+        "checkedAt": "2026-11-17"
+      },
+      "sourceReviews": {
+        "count": 2244,
+        "recordedAt": "2026-11-17"
+      },
+      "sourceUrl": "https://shopee.co.id/product/170672780/4211679991",
+      "images": [
+        {
+          "path": "https://down-id.img.susercontent.com/file/id-11134207-7r98y-lubll4kgylsi87",
+          "source": "https://down-id.img.susercontent.com/file/id-11134207-7r98y-lubll4kgylsi87",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F170672780%2F4211679991?&affiliate_id=11369851901&sub_id=threadskebersihanlapmicro404020261117----",
+          "marketplace": "Shopee",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ]
+    },
+    {
+      "id": "jipclo-kaos-oversized-16s",
+      "slug": "jipclo-kaos-oversized-16s",
+      "name": "JipClo Kaos Polos Oversized Heavyweight 16s",
+      "category": "fashion",
+      "subcategory": "atasan",
+      "legacyCategory": "atasan-casual",
+      "comparisonType": null,
+      "description": "Kaos polos oversized berbahan katun heavyweight 16s yang tebal, adem, dan jatuh rapi dengan potongan boxy cut. Mudah dipadukan dengan celana kulot atau rok midi untuk tampilan harian minimalis.",
+      "specifications": {
+        "Bahan": "Katun heavyweight 16s",
+        "Potongan": "Oversized boxy"
+      },
+      "referencePrice": {
+        "amount": 98000,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/42390193/9900462321",
+      "images": [
+        {
+          "path": "/images/products/jipclo-kaos-oversized-16s.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/jipclo-kaos-oversized-16s.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F42390193%2F9900462321?&affiliate_id=11369851901&sub_id=threadsfashionjipclo16s20261128",
+          "marketplace": "Shopee",
+          "merchant": "Jipclo Official Shop",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    },
+    {
+      "id": "bostanten-emma-bag",
+      "slug": "bostanten-emma-bag",
+      "name": "Bostanten Emma Bag",
+      "category": "fashion",
+      "subcategory": "tas",
+      "legacyCategory": "tas",
+      "comparisonType": "tas",
+      "description": "Tas wanita multifungsi dari kulit sintetis PU yang dapat dipakai sebagai sling bag maupun shoulder bag. Desainnya ringkas dan bersih sehingga cocok untuk outfit kasual hingga acara kondangan.",
+      "specifications": {
+        "Bahan": "Kulit sintetis PU",
+        "Cara pakai": "Selempang atau bahu"
+      },
+      "referencePrice": {
+        "amount": 165999,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/482802246/28652377885",
+      "images": [
+        {
+          "path": "/images/products/bostanten-emma-bag.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/bostanten-emma-bag.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F482802246%2F28652377885?&affiliate_id=11369851901&sub_id=threadsfashionbostantenemma20261128",
+          "marketplace": "Shopee",
+          "merchant": "Bostanten Official Shop",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    },
+    {
+      "id": "hody-ayana-bag",
+      "slug": "hody-ayana-bag",
+      "name": "Hody AYANA Bag",
+      "category": "fashion",
+      "subcategory": "tas",
+      "legacyCategory": "tas",
+      "comparisonType": "tas",
+      "description": "Tas selempang lokal berbahan kulit sintetis halus dengan siluet modern yang ringan dibawa seharian. Pilihan aman untuk melengkapi gaya smart casual kantor maupun jalan santai.",
+      "specifications": {
+        "Bahan": "Kulit sintetis",
+        "Cara pakai": "Selempang"
+      },
+      "referencePrice": {
+        "amount": 134000,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/218087753/19089153931",
+      "images": [
+        {
+          "path": "/images/products/hody-ayana-bag.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/hody-ayana-bag.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F218087753%2F19089153931?&affiliate_id=11369851901&sub_id=threadsfashionhodyayana20261128",
+          "marketplace": "Shopee",
+          "merchant": "Hody Official Shop",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    },
+    {
+      "id": "midun-asria-cardigan",
+      "slug": "midun-asria-cardigan",
+      "name": "Midun.project Asria Flowers Cardigan",
+      "category": "fashion",
+      "subcategory": "atasan",
+      "legacyCategory": "atasan-kantor",
+      "comparisonType": "cardigan",
+      "description": "Cardigan rajut motif bunga bernuansa Korean style dengan detail rapi yang memberi kesan feminin dan profesional. Nyaman dijadikan outer kantor maupun atasan utama dengan kancing penuh.",
+      "specifications": {
+        "Motif": "Bunga",
+        "Jenis": "Cardigan rajut"
+      },
+      "referencePrice": {
+        "amount": 161099,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/41922859/41662355950",
+      "images": [
+        {
+          "path": "/images/products/midun-asria-cardigan.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/midun-asria-cardigan.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F41922859%2F41662355950?&affiliate_id=11369851901&sub_id=threadsfashionmidunasria20261128",
+          "marketplace": "Shopee",
+          "merchant": "Midun.project Official",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    },
+    {
+      "id": "hiza-keyko-tunic",
+      "slug": "hiza-keyko-tunic",
+      "name": "HIZA Keyko Tunic (Blouse Etnik)",
+      "category": "fashion",
+      "subcategory": "atasan",
+      "legacyCategory": "atasan-casual",
+      "comparisonType": null,
+      "description": "Blouse tunik bermotif etnik modern dengan potongan longgar yang sopan dan nyaman dipakai seharian. Cocok untuk aktivitas harian, pengajian, hingga acara keluarga semi-formal.",
+      "referencePrice": {
+        "amount": 129630,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/33239640/29630523349",
+      "images": [
+        {
+          "path": "/images/products/hiza-keyko-tunic.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/hiza-keyko-tunic.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F33239640%2F29630523349?&affiliate_id=11369851901&sub_id=threadsfashionhizakeyko20261128",
+          "marketplace": "Shopee",
+          "merchant": "hiza.official",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    },
+    {
+      "id": "jdf-livia-top-renda",
+      "slug": "jdf-livia-top-renda",
+      "name": "JDF - ON - LIVIA Top Renda Blouse Wanita Motif Kotak",
+      "category": "fashion",
+      "subcategory": "atasan",
+      "legacyCategory": "atasan-casual",
+      "comparisonType": null,
+      "description": "Blouse wanita motif kotak bergaya Korean style dengan aksen renda manis di bagian kerah dan lengan. Ringan, terjangkau, dan pas untuk hangout kafe atau kuliah.",
+      "referencePrice": {
+        "amount": 34901,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/128973635/52510482643",
+      "images": [
+        {
+          "path": "/images/products/jdf-livia-top-renda.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/jdf-livia-top-renda.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F128973635%2F52510482643?&affiliate_id=11369851901&sub_id=threadsfashionliviatop20261128",
+          "marketplace": "Shopee",
+          "merchant": "JOANAFASHION",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    },
+    {
+      "id": "adibabyara-qadija-dress",
+      "slug": "adibabyara-qadija-dress",
+      "name": "ADIBABYARA QADIJA Dress Kondangan",
+      "category": "fashion",
+      "subcategory": "dress",
+      "legacyCategory": "gamis-kondangan",
+      "comparisonType": "dress",
+      "description": "Gamis dress kondangan berpotongan anggun dengan jatuhan kain yang rapi untuk acara resepsi, lamaran, maupun hari raya. Tampil elegan tanpa perlu aksesori berlebihan.",
+      "referencePrice": {
+        "amount": 160650,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/6053166/29903338320",
+      "images": [
+        {
+          "path": "/images/products/adibabyara-qadija-dress.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/adibabyara-qadija-dress.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F6053166%2F29903338320?&affiliate_id=11369851901&sub_id=threadsfashionadibabyaraqadija20261128",
+          "marketplace": "Shopee",
+          "merchant": "ADIBABYARA Official",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    },
+    {
+      "id": "alln-cardigan-rajut-totol",
+      "slug": "alln-cardigan-rajut-totol",
+      "name": "ALLN Knitwear Cardigan Rajut Motif Totol",
+      "category": "fashion",
+      "subcategory": "atasan",
+      "legacyCategory": "atasan-casual",
+      "comparisonType": "cardigan",
+      "description": "Cardigan rajut motif totol dengan tekstur lembut dan ketebalan pas untuk cuaca sejuk maupun ruangan ber-AC. Mudah di-layer di atas kaos polos atau blouse kasual.",
+      "specifications": {
+        "Motif": "Totol",
+        "Jenis": "Cardigan rajut"
+      },
+      "referencePrice": {
+        "amount": 122767,
+        "currency": "IDR",
+        "checkedAt": "2026-12-01"
+      },
+      "sourceUrl": "https://shopee.co.id/product/19285871/23973158665",
+      "images": [
+        {
+          "path": "/images/products/alln-cardigan-rajut-totol.jpg",
+          "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/products/alln-cardigan-rajut-totol.jpg",
+          "rights": "pending"
+        }
+      ],
+      "offers": [
+        {
+          "url": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F19285871%2F23973158665?&affiliate_id=11369851901&sub_id=threadsfashionallncardigan20261128",
+          "marketplace": "Shopee",
+          "merchant": "ALLN Knitwear",
+          "verification": "unverified"
+        }
+      ],
+      "status": "published",
+      "verification": "source-only",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/affiliate_links.md",
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ]
+    }
+  ],
+  "content": [
+    {
+      "id": "look-kondangan-qadija-emma",
+      "slug": "dress-kondangan-elegan-emma-bag",
+      "title": "Look Kondangan Elegan: Qadija Dress + Emma Bag",
+      "description": "Paduan gamis kondangan ADIBABYARA QADIJA yang jatuh anggun dengan Bostanten Emma Bag berdesain minimalis. Tampilan rapi untuk resepsi siang maupun malam tanpa terlihat berlebihan.",
+      "category": "fashion",
+      "type": "lookbook",
+      "legacyCategory": "gamis-kondangan",
+      "occasion": "Kondangan",
+      "style": "Elegan",
+      "publishedAt": "2026-12-01",
+      "productIds": [
+        "adibabyara-qadija-dress",
+        "bostanten-emma-bag"
+      ],
+      "alternativeIds": [
+        "hody-ayana-bag",
+        "midun-asria-cardigan"
+      ],
+      "hero": {
+        "path": "/images/lookbook/dress-kondangan-elegan-emma-bag.jpg",
+        "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/lookbook/dress-kondangan-elegan-emma-bag.jpg",
+        "rights": "pending",
+        "aiModified": true
+      },
+      "status": "published",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/outfits.ts"
+      ]
+    },
+    {
+      "id": "look-kantor-asria-ayana",
+      "slug": "smart-casual-kantor-korean-cardigan",
+      "title": "Smart Casual Kantor: Asria Flowers Cardigan + Ayana Bag",
+      "description": "Gaya kerja ala Korean style memadukan Midun.project Asria Flowers Cardigan yang rapi dengan Hody AYANA Bag. Nyaman dipakai dari jam kantor sampai makan malam bersama rekan kerja.",
+      "category": "fashion",
+      "type": "lookbook",
+      "legacyCategory": "atasan-kantor",
+      "occasion": "Kantor",
+      "style": "Smart casual",
+      "publishedAt": "2026-11-30",
+      "productIds": [
+        "midun-asria-cardigan",
+        "hody-ayana-bag"
+      ],
+      "alternativeIds": [
+        "bostanten-emma-bag",
+        "hiza-keyko-tunic"
+      ],
+      "hero": {
+        "path": "/images/lookbook/smart-casual-kantor-korean-cardigan.jpg",
+        "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/lookbook/smart-casual-kantor-korean-cardigan.jpg",
+        "rights": "pending",
+        "aiModified": true
+      },
+      "status": "published",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/outfits.ts"
+      ]
+    },
+    {
+      "id": "look-daily-jipclo-emma",
+      "slug": "streetwear-oversized-hangout-harian",
+      "title": "Hangout Santai: Kaos Oversized JipClo + Emma Bag",
+      "description": "Kombinasi effortless untuk aktivitas harian memakai JipClo Kaos Polos Oversized Heavyweight 16s yang berstruktur tebal dipadukan dengan Bostanten Emma Bag agar tetap terlihat rapi.",
+      "category": "fashion",
+      "type": "lookbook",
+      "legacyCategory": "atasan-casual",
+      "occasion": "Daily",
+      "style": "Kasual",
+      "publishedAt": "2026-11-29",
+      "productIds": [
+        "jipclo-kaos-oversized-16s",
+        "bostanten-emma-bag"
+      ],
+      "alternativeIds": [
+        "alln-cardigan-rajut-totol",
+        "hody-ayana-bag"
+      ],
+      "hero": {
+        "path": "/images/lookbook/streetwear-oversized-hangout-harian.jpg",
+        "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/lookbook/streetwear-oversized-hangout-harian.jpg",
+        "rights": "pending",
+        "aiModified": true
+      },
+      "status": "published",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/outfits.ts"
+      ]
+    },
+    {
+      "id": "look-etnik-keyko-ayana",
+      "slug": "etnik-modern-keyko-tunic-daily",
+      "title": "Etnik Modern Harian: Keyko Tunic + Ayana Bag",
+      "description": "Tampilan sopan dan segar dengan HIZA Keyko Tunic bermotif etnik halus yang dipasangkan bersama Hody AYANA Bag. Cocok untuk kunjungan keluarga, arisan, atau kegiatan kasual rapi.",
+      "category": "fashion",
+      "type": "lookbook",
+      "legacyCategory": "atasan-casual",
+      "occasion": "Daily",
+      "style": "Etnik modern",
+      "publishedAt": "2026-11-28",
+      "productIds": [
+        "hiza-keyko-tunic",
+        "hody-ayana-bag"
+      ],
+      "alternativeIds": [
+        "bostanten-emma-bag",
+        "adibabyara-qadija-dress"
+      ],
+      "hero": {
+        "path": "/images/lookbook/etnik-modern-keyko-tunic-daily.jpg",
+        "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/lookbook/etnik-modern-keyko-tunic-daily.jpg",
+        "rights": "pending",
+        "aiModified": true
+      },
+      "status": "published",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/outfits.ts"
+      ]
+    },
+    {
+      "id": "look-cafe-livia-alln",
+      "slug": "korean-cafe-look-livia-blouse",
+      "title": "Korean Cafe Look: Livia Renda Blouse + Totol Cardigan",
+      "description": "Layering manis ala kafe Korea dengan JDF LIVIA Top Renda motif kotak dan ALLN Knitwear Cardigan Rajut Motif Totol, dilengkapi Bostanten Emma Bag untuk detail yang seimbang.",
+      "category": "fashion",
+      "type": "lookbook",
+      "legacyCategory": "atasan-casual",
+      "occasion": "Hangout",
+      "style": "Korean style",
+      "publishedAt": "2026-11-27",
+      "productIds": [
+        "jdf-livia-top-renda",
+        "alln-cardigan-rajut-totol",
+        "bostanten-emma-bag"
+      ],
+      "alternativeIds": [
+        "hody-ayana-bag",
+        "jipclo-kaos-oversized-16s"
+      ],
+      "hero": {
+        "path": "/images/lookbook/korean-cafe-look-livia-blouse.jpg",
+        "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/lookbook/korean-cafe-look-livia-blouse.jpg",
+        "rights": "pending",
+        "aiModified": true
+      },
+      "status": "published",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/outfits.ts"
+      ]
+    },
+    {
+      "id": "look-tas-minimalis-harian",
+      "slug": "tas-minimalis-daily-ke-kantor",
+      "title": "Pilihan Tas Minimalis: Emma Bag & Ayana Bag untuk Harian",
+      "description": "Dua rekomendasi tas selempang minimalis berbahan kulit sintetis halus yang serbaguna untuk menemani outfit kerja, kuliah, hingga acara akhir pekan.",
+      "category": "fashion",
+      "type": "lookbook",
+      "legacyCategory": "tas",
+      "occasion": "Daily & Kantor",
+      "style": "Minimalis",
+      "publishedAt": "2026-11-26",
+      "productIds": [
+        "bostanten-emma-bag",
+        "hody-ayana-bag"
+      ],
+      "alternativeIds": [
+        "midun-asria-cardigan",
+        "jipclo-kaos-oversized-16s"
+      ],
+      "hero": {
+        "path": "/images/lookbook/tas-minimalis-daily-ke-kantor.jpg",
+        "source": "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/public/images/lookbook/tas-minimalis-daily-ke-kantor.jpg",
+        "rights": "pending",
+        "aiModified": true
+      },
+      "status": "published",
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/outfits.ts"
+      ]
+    },
+    {
+      "id": "stoples-untuk-dapur",
+      "slug": "stoples-untuk-dapur",
+      "title": "Memilih stoples untuk dapur kecil",
+      "description": "Mulai dari ukuran rak, cara mengisi ulang, dan apa yang biasa kamu simpan.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-285776524-9319757413",
+        "P-285776524-9611654445"
+      ],
+      "sections": [
+        {
+          "heading": "Sisakan ruang untuk tangan",
+          "text": "Ukur tinggi rak dari alas ke bagian atas, lalu sisakan ruang agar stoples bisa diangkat tanpa dimiringkan. Ukur juga bukaan pintu dan jarak ke engsel. Bila stoples berjejer dua baris, prioritaskan bahan paling sering dipakai di baris depan."
+        },
+        {
+          "heading": "Tentukan isi sebelum memilih wadah",
+          "text": "Bumbu yang dipakai per sendok butuh bukaan yang bisa dilalui sendok takar. Untuk persediaan yang dibeli per kemasan, cocokkan kapasitas dengan isi satu kemasan. Simpan label tanggal kedaluwarsa dari kemasan asli."
+        },
+        {
+          "heading": "Bandingkan varian di listing",
+          "text": "Neron Glass Jar Mini dan Terra Jar menyediakan dua titik awal. Cek kapasitas, dimensi luar, petunjuk cuci, dan tipe tutup pada varian yang kamu pilih sebelum membeli."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "panduan-talenan",
+      "slug": "panduan-talenan",
+      "title": "Memilih talenan yang pas di meja",
+      "description": "Cocokkan area potong, cara mencuci, dan tempat menyimpan sebelum memilih material.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-369346857-8465804692",
+        "P-34950647-26804200859"
+      ],
+      "sections": [
+        {
+          "heading": "Ukur area yang benar-benar tersedia",
+          "text": "Coba letakkan selembar kertas sebesar talenan yang kamu incar. Periksa apakah masih ada ruang untuk bahan mentah dan wadah hasil potong. Ukuran bak cuci ikut menentukan seberapa mudah talenan dibersihkan."
+        },
+        {
+          "heading": "Sesuaikan rutinitas bersih-bersih",
+          "text": "Cek instruksi perawatan tiap produk. Jika kamu sering memotong bahan mentah dan makanan siap santap, pertimbangkan talenan terpisah atau cuci permukaan dan alat sebelum berganti tugas. Simpan talenan dalam keadaan kering sesuai petunjuk penjual."
+        },
+        {
+          "heading": "Bandingkan pilihan dari katalog",
+          "text": "Gunakan ECOCO Natural Wheat Straw dan talenan mahoni sebagai pembanding. Cek dimensi luar, ketebalan, berat, dan apakah permukaan mudah bergeser pada meja yang kamu pakai."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "pilih-gelas-ukur",
+      "slug": "pilih-gelas-ukur",
+      "title": "Cara memilih gelas ukur",
+      "description": "Perhatikan skala yang dipakai resep dan seberapa mudah membacanya saat menuang.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-507937691-42705983156",
+        "P-507937691-42126532624"
+      ],
+      "sections": [
+        {
+          "heading": "Catat ukuran dari resep favorit",
+          "text": "Periksa apakah resep paling sering menyebut mililiter atau cangkir. Pilih skala yang cocok. Untuk volume kecil, lihat jarak antar garis ukur, terutama bila resep menggunakan takaran seperti 25 ml."
+        },
+        {
+          "heading": "Perhatikan cara membaca",
+          "text": "Baca volume cairan saat gelas berada di meja datar dan posisi mata sejajar tanda ukur. Pegangan dan bibir tuang ikut menentukan kendali saat memindahkan cairan ke wadah sempit."
+        },
+        {
+          "heading": "Cocokkan versi BR10 dan B4",
+          "text": "Buka listing masing-masing untuk mengecek kapasitas, satuan skala, bahan, dan petunjuk suhu. Varian yang paling cocok adalah varian yang memenuhi kebutuhan resep dan muat di tempat penyimpananmu."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "pilih-pel-rumah",
+      "slug": "pilih-pel-rumah",
+      "title": "Memilih pel untuk rutinitas rumah",
+      "description": "Pertimbangkan jenis lantai, cara memeras, dan penyimpanan alat setelah dipakai.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-773580897-25100926956",
+        "P-773580897-22260777906",
+        "P-773580897-42972641388"
+      ],
+      "sections": [
+        {
+          "heading": "Mulai dari jenis lantai",
+          "text": "Ikuti petunjuk perawatan lantai untuk menentukan seberapa basah permukaan boleh dibersihkan. Bila ruangan kecil atau penuh furnitur, ukur jarak terendah di bawah meja dan lemari sebelum memilih kepala pel."
+        },
+        {
+          "heading": "Periksa sistem peras dan isi ulang",
+          "text": "Periksa apakah kamu perlu ember terpisah, berapa ruang untuk menjemur kain, dan apakah kain pengganti dijual untuk model yang sama. Pertimbangkan total biaya selama pemakaian, termasuk aksesori pengganti."
+        },
+        {
+          "heading": "Bandingkan seri BONBOX",
+          "text": "Periksa BCT3505, BCT3903, dan BCT3802 satu per satu. Pastikan paket yang dipilih berisi komponen yang dibutuhkan, lalu cocokkan panjang gagang dan ukuran kepala pel dari listing."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "pilih-kotak-penyimpanan",
+      "slug": "pilih-kotak-penyimpanan",
+      "title": "Memilih kotak untuk kamar sempit",
+      "description": "Ukur ruang yang tersisa di bawah ranjang dan tentukan seberapa sering isinya akan diambil.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-1001893000-22342849965",
+        "P-1001893000-23851220047",
+        "P-1076838044-27142854195"
+      ],
+      "sections": [
+        {
+          "heading": "Ukur bukaan terendah",
+          "text": "Ukur dari lantai ke bagian ranjang yang paling rendah, termasuk palang dan kaki ranjang di jalur tarik. Jika ada karpet, gunakan permukaan karpet sebagai titik awal pengukuran."
+        },
+        {
+          "heading": "Pisahkan barang harian dan musiman",
+          "text": "Barang harian lebih mudah dijangkau di rak terbuka atau wadah dangkal. Simpan barang musiman di kotak tertutup dan beri label di bagian yang menghadap keluar. Sisakan ruang untuk menarik kotak tanpa memindahkan furnitur."
+        },
+        {
+          "heading": "Bandingkan bentuk penyimpanan",
+          "text": "Bandingkan kotak bawah tempat tidur, storage box lipat, dan rak dokumen sesuai barang yang perlu ditata. Untuk wadah bertumpuk, cek daya dukung dan petunjuk susun dari penjual."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "pilih-tas-harian",
+      "slug": "pilih-tas-harian",
+      "title": "Memilih tas untuk aktivitas harian",
+      "description": "Tentukan barang yang selalu dibawa dan periksa cara pakai yang paling nyaman untuk perjalananmu.",
+      "category": "fashion",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "bostanten-emma-bag",
+        "hody-ayana-bag"
+      ],
+      "sections": [
+        {
+          "heading": "Coba daftar bawaan satu hari",
+          "text": "Ukur dompet, gawai, botol, dan barang terbesar yang selalu kamu bawa. Bandingkan dengan ukuran bagian dalam dan lebar bukaan. Dimensi luar tas hanya membantu memperkirakan ruang."
+        },
+        {
+          "heading": "Periksa tali dan akses",
+          "text": "Cek apakah panjang tali bisa diatur sesuai tinggi badan dan apakah ada kantong yang mudah dijangkau. Pertimbangkan keamanan penutup saat naik transportasi umum dan ruang untuk barang yang perlu cepat dikeluarkan."
+        },
+        {
+          "heading": "Bandingkan Emma dan Ayana",
+          "text": "Keduanya tercatat sebagai tas berbahan kulit sintetis pada sumber katalog. Tinjau dimensi, kompartemen, warna, dan ketentuan pengembalian pada listing varian yang kamu pilih."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "cardigan-untuk-layering",
+      "slug": "cardigan-untuk-layering",
+      "title": "Memilih cardigan untuk layering",
+      "description": "Cocokkan ruang di bahu dan lengan dengan pakaian yang sudah ada di lemari.",
+      "category": "fashion",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "midun-asria-cardigan",
+        "alln-cardigan-rajut-totol"
+      ],
+      "sections": [
+        {
+          "heading": "Coba dengan atasan yang paling tebal",
+          "text": "Ukur atasan yang biasa dipakai sebagai lapisan dalam. Bandingkan lebar dada, bahu, dan lengan dengan tabel ukuran cardigan. Perhatikan apakah ukuran penjual mengacu ke pakaian atau ukuran tubuh."
+        },
+        {
+          "heading": "Tentukan proporsi dari pakaian yang sudah ada",
+          "text": "Coba lipat ujung atasan lama pada panjang cardigan yang diincar untuk memperkirakan jatuhnya. Jika cardigan akan dikancing, cek kelonggaran saat duduk dan mengangkat lengan."
+        },
+        {
+          "heading": "Cocokkan motif dan perawatan",
+          "text": "Asria menampilkan motif bunga dalam sumber, sedangkan ALLN menampilkan motif totol. Pertimbangkan perpaduan dengan bawahan polos dan cek instruksi cuci sebelum memilih rajutan."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "dapur-ringkas",
+      "slug": "dapur-ringkas",
+      "title": "Dapur ringkas",
+      "description": "Pilihan alat ukur, talenan, dan stoples untuk meja dapur dengan ruang terbatas.",
+      "category": "home-living",
+      "type": "collection",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-285776524-9319757413",
+        "P-285776524-9611654445",
+        "P-369346857-8465804692",
+        "P-507937691-42705983156"
+      ],
+      "sections": [
+        {
+          "heading": "Kriteria pilihan",
+          "text": "Dahulukan peralatan yang menyelesaikan tugas berulang seperti menakar, memotong, dan menyimpan bumbu. Periksa ukuran dari listing agar alat muat di area kerja dan rak yang sudah ada."
+        },
+        {
+          "heading": "Mulai dari satu zona",
+          "text": "Letakkan wadah bumbu dekat area olah dan kosongkan satu bidang untuk talenan. Tambahkan gelas ukur jika resep harian membutuhkan takaran yang konsisten."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": [
+        "stoples-untuk-dapur",
+        "panduan-talenan",
+        "pilih-gelas-ukur"
+      ]
+    },
+    {
+      "id": "kamar-kos-lebih-rapi",
+      "slug": "kamar-kos-lebih-rapi",
+      "title": "Kamar kos lebih rapi",
+      "description": "Kotak simpan dan rak dokumen untuk memanfaatkan ruang di bawah ranjang atau di tepi meja.",
+      "category": "home-living",
+      "type": "collection",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-1001893000-22342849965",
+        "P-1001893000-23851220047",
+        "P-1076838044-27142854195"
+      ],
+      "sections": [
+        {
+          "heading": "Kriteria pilihan",
+          "text": "Pilih berdasarkan dimensi ruang dan frekuensi pemakaian. Rak terbuka membantu mengambil berkas secara rutin, sementara kotak di bawah ranjang cocok untuk simpanan yang sesekali diambil."
+        },
+        {
+          "heading": "Utamakan ukuran ruang",
+          "text": "Ukur bukaan sebelum memilih wadah. Pertimbangkan volume saat kotak penuh dan arah membukanya agar tetap bisa digunakan di ruang sempit."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": [
+        "pilih-kotak-penyimpanan"
+      ]
+    },
+    {
+      "id": "alat-bersih-bersih",
+      "slug": "alat-bersih-bersih",
+      "title": "Peralatan bersih-bersih",
+      "description": "Buat satu tempat simpan untuk alat yang sering dipakai membersihkan lantai, kamar mandi, dan meja.",
+      "category": "home-living",
+      "type": "collection",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-229515338-25258587453",
+        "P-697579966-41560757587",
+        "P-237489178-13235573862",
+        "P-773580897-25100926956"
+      ],
+      "sections": [
+        {
+          "heading": "Kriteria pilihan",
+          "text": "Pilih alat berdasarkan permukaan dan lokasi. Pisahkan lap dapur dari alat kamar mandi. Cek tempat menjemur, ruang gantung, dan ketersediaan kepala pengganti."
+        },
+        {
+          "heading": "Atur urutan pemakaian",
+          "text": "Mulai dari permukaan tinggi lalu bersihkan lantai terakhir. Simpan alat dalam keadaan kering sesuai arahan produk agar lebih mudah digunakan kembali."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": [
+        "pilih-pel-rumah"
+      ]
+    },
+    {
+      "id": "memilih-rak-panci",
+      "slug": "memilih-rak-panci",
+      "title": "Memilih rak panci untuk dapur kecil",
+      "description": "Ukur wajan terbesar dan ruang di dalam kabinet agar gagang serta tutup bisa diambil dengan mudah.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-183735737-18729874525",
+        "P-21738068-25602903412"
+      ],
+      "sections": [
+        {
+          "heading": "Ukur panci dengan gagang dan tutup terpasang",
+          "text": "Catat diameter panci, panjang total dengan gagang, dan tinggi hingga pegangan tutup. Ukur pula bukaan kabinet dari titik engsel yang paling menonjol. Coba sisakan ruang untuk mengangkat panci dari rak tanpa menggesek tingkat di atasnya."
+        },
+        {
+          "heading": "Tentukan barang yang perlu mudah diambil",
+          "text": "Tempatkan panci sehari-hari pada tingkat yang bisa dijangkau dengan satu tangan. Jika wajan besar jarang dipakai, pertimbangkan menyimpannya terpisah supaya ruang rak tetap berguna. Pastikan rak berdiri pada permukaan datar, lalu cocokkan berat panci dengan daya dukung yang dicantumkan penjual."
+        },
+        {
+          "heading": "Cek rak tiga tingkat dan rak WARS",
+          "text": "Bandingkan Rak Panci Susun 3 Tingkat dan WARS Rak Dapur Panci Wajan melalui listing masing-masing. Cari dimensi yang sudah termasuk kaki rak serta jarak antartingkat. Cermati juga foto varian untuk memahami arah pemasangan dan tempat gagang akan menonjol."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": [
+        "dapur-ringkas",
+        "pilih-kotak-penyimpanan"
+      ]
+    },
+    {
+      "id": "memilih-sikat-kamar-mandi",
+      "slug": "memilih-sikat-kamar-mandi",
+      "title": "Memilih sikat kamar mandi sesuai permukaan",
+      "description": "Sesuaikan lebar kepala, panjang gagang, dan alat yang dibutuhkan untuk sudut atau bidang lantai.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-697579966-41560757587",
+        "P-1236550443-24132062137"
+      ],
+      "sections": [
+        {
+          "heading": "Pisahkan bidang lebar dan sudut sempit",
+          "text": "Bidang lantai yang luas membutuhkan ruang untuk mengayunkan gagang. Di sudut dekat kloset atau saluran air, ukur celah yang harus dilewati kepala sikat. Sikat yang cocok untuk lantai utama bisa terlalu lebar untuk mencapai sudut tersebut."
+        },
+        {
+          "heading": "Periksa bulu sikat dan gagang",
+          "text": "Ikuti petunjuk perawatan permukaan kamar mandi sebelum memilih bulu keras atau lembut. Coba gerakan menyikat dengan gagang yang sudah ada untuk memperkirakan panjang yang bisa dipakai tanpa membungkuk berlebihan. Periksa tempat meniriskan dan menyimpan alat dalam keadaan kering."
+        },
+        {
+          "heading": "Bandingkan fungsi sikat dan wiper",
+          "text": "Lihat foto komponen pada ZOLELE C4 2in1 dan freemir 3in1 + Wiper. Cek fungsi apa saja yang termasuk pada varian tersebut, apakah kepala bisa dilepas, dan apakah ada bagian pengganti. Jika sudut kecil adalah prioritas, bandingkan dimensi kepala sebelum memilih berdasarkan jumlah fungsi."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": [
+        "alat-bersih-bersih",
+        "pilih-pel-rumah"
+      ]
+    },
+    {
+      "id": "memilih-organizer-dokumen",
+      "slug": "memilih-organizer-dokumen",
+      "title": "Memilih organizer untuk dokumen A4",
+      "description": "Pilah berkas yang sering dibuka, dokumen yang diarsipkan, dan kertas yang perlu dibawa keluar.",
+      "category": "home-living",
+      "type": "guide",
+      "author": "Redaksi Harian",
+      "publishedAt": "2026-12-11",
+      "status": "published",
+      "productIds": [
+        "P-1076838044-27142854195",
+        "P-513462614-41473451579",
+        "P-748840701-43267048982"
+      ],
+      "sections": [
+        {
+          "heading": "Pilah berkas berdasarkan frekuensi",
+          "text": "Mulai dengan tiga kelompok: dokumen yang diproses minggu ini, arsip yang perlu disimpan, dan berkas yang rutin dibawa. Gunakan tempat yang mudah dijangkau untuk kelompok pertama dan beri label pada kelompok arsip supaya mudah diambil saat dibutuhkan."
+        },
+        {
+          "heading": "Bandingkan ukuran luar dan ukuran dalam",
+          "text": "Kertas A4 berukuran 210 × 297 mm. Jika dokumen masuk ke map atau selongsong pelindung, ukur bentuk yang sudah dibungkus karena ukurannya lebih besar. Cek kedalaman rak meja, lebar bukaan, dan kapasitas saat isi bertambah."
+        },
+        {
+          "heading": "Pilih bentuk sesuai alur pemakaian",
+          "text": "Rak dokumen FIVEVOO dapat dipertimbangkan untuk akses di meja. Untuk berkas yang perlu dipisah atau dibawa, cek konfigurasi VOOVA Map Folder dan dimensi dalam VOOVA Tas Dokumen A4 di listing masing-masing. Cocokkan bentuk dengan rutinitas penyimpanan dan jumlah berkas."
+        }
+      ],
+      "evidence": [
+        "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+      ],
+      "relatedIds": [
+        "kamar-kos-lebih-rapi",
+        "pilih-kotak-penyimpanan"
+      ]
+    }
+  ]
+}

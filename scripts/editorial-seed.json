@@ -1,0 +1,444 @@
+[
+  {
+    "id": "stoples-untuk-dapur",
+    "slug": "stoples-untuk-dapur",
+    "title": "Memilih stoples untuk dapur kecil",
+    "description": "Mulai dari ukuran rak, cara mengisi ulang, dan apa yang biasa kamu simpan.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-285776524-9319757413",
+      "P-285776524-9611654445"
+    ],
+    "sections": [
+      {
+        "heading": "Sisakan ruang untuk tangan",
+        "text": "Ukur tinggi rak dari alas ke bagian atas, lalu sisakan ruang agar stoples bisa diangkat tanpa dimiringkan. Ukur juga bukaan pintu dan jarak ke engsel. Bila stoples berjejer dua baris, prioritaskan bahan paling sering dipakai di baris depan."
+      },
+      {
+        "heading": "Tentukan isi sebelum memilih wadah",
+        "text": "Bumbu yang dipakai per sendok butuh bukaan yang bisa dilalui sendok takar. Untuk persediaan yang dibeli per kemasan, cocokkan kapasitas dengan isi satu kemasan. Simpan label tanggal kedaluwarsa dari kemasan asli."
+      },
+      {
+        "heading": "Bandingkan varian di listing",
+        "text": "Neron Glass Jar Mini dan Terra Jar menyediakan dua titik awal. Cek kapasitas, dimensi luar, petunjuk cuci, dan tipe tutup pada varian yang kamu pilih sebelum membeli."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "panduan-talenan",
+    "slug": "panduan-talenan",
+    "title": "Memilih talenan yang pas di meja",
+    "description": "Cocokkan area potong, cara mencuci, dan tempat menyimpan sebelum memilih material.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-369346857-8465804692",
+      "P-34950647-26804200859"
+    ],
+    "sections": [
+      {
+        "heading": "Ukur area yang benar-benar tersedia",
+        "text": "Coba letakkan selembar kertas sebesar talenan yang kamu incar. Periksa apakah masih ada ruang untuk bahan mentah dan wadah hasil potong. Ukuran bak cuci ikut menentukan seberapa mudah talenan dibersihkan."
+      },
+      {
+        "heading": "Sesuaikan rutinitas bersih-bersih",
+        "text": "Cek instruksi perawatan tiap produk. Jika kamu sering memotong bahan mentah dan makanan siap santap, pertimbangkan talenan terpisah atau cuci permukaan dan alat sebelum berganti tugas. Simpan talenan dalam keadaan kering sesuai petunjuk penjual."
+      },
+      {
+        "heading": "Bandingkan pilihan dari katalog",
+        "text": "Gunakan ECOCO Natural Wheat Straw dan talenan mahoni sebagai pembanding. Cek dimensi luar, ketebalan, berat, dan apakah permukaan mudah bergeser pada meja yang kamu pakai."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "pilih-gelas-ukur",
+    "slug": "pilih-gelas-ukur",
+    "title": "Cara memilih gelas ukur",
+    "description": "Perhatikan skala yang dipakai resep dan seberapa mudah membacanya saat menuang.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-507937691-42705983156",
+      "P-507937691-42126532624"
+    ],
+    "sections": [
+      {
+        "heading": "Catat ukuran dari resep favorit",
+        "text": "Periksa apakah resep paling sering menyebut mililiter atau cangkir. Pilih skala yang cocok. Untuk volume kecil, lihat jarak antar garis ukur, terutama bila resep menggunakan takaran seperti 25 ml."
+      },
+      {
+        "heading": "Perhatikan cara membaca",
+        "text": "Baca volume cairan saat gelas berada di meja datar dan posisi mata sejajar tanda ukur. Pegangan dan bibir tuang ikut menentukan kendali saat memindahkan cairan ke wadah sempit."
+      },
+      {
+        "heading": "Cocokkan versi BR10 dan B4",
+        "text": "Buka listing masing-masing untuk mengecek kapasitas, satuan skala, bahan, dan petunjuk suhu. Varian yang paling cocok adalah varian yang memenuhi kebutuhan resep dan muat di tempat penyimpananmu."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "pilih-pel-rumah",
+    "slug": "pilih-pel-rumah",
+    "title": "Memilih pel untuk rutinitas rumah",
+    "description": "Pertimbangkan jenis lantai, cara memeras, dan penyimpanan alat setelah dipakai.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-773580897-25100926956",
+      "P-773580897-22260777906",
+      "P-773580897-42972641388"
+    ],
+    "sections": [
+      {
+        "heading": "Mulai dari jenis lantai",
+        "text": "Ikuti petunjuk perawatan lantai untuk menentukan seberapa basah permukaan boleh dibersihkan. Bila ruangan kecil atau penuh furnitur, ukur jarak terendah di bawah meja dan lemari sebelum memilih kepala pel."
+      },
+      {
+        "heading": "Periksa sistem peras dan isi ulang",
+        "text": "Periksa apakah kamu perlu ember terpisah, berapa ruang untuk menjemur kain, dan apakah kain pengganti dijual untuk model yang sama. Pertimbangkan total biaya selama pemakaian, termasuk aksesori pengganti."
+      },
+      {
+        "heading": "Bandingkan seri BONBOX",
+        "text": "Periksa BCT3505, BCT3903, dan BCT3802 satu per satu. Pastikan paket yang dipilih berisi komponen yang dibutuhkan, lalu cocokkan panjang gagang dan ukuran kepala pel dari listing."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "pilih-kotak-penyimpanan",
+    "slug": "pilih-kotak-penyimpanan",
+    "title": "Memilih kotak untuk kamar sempit",
+    "description": "Ukur ruang yang tersisa di bawah ranjang dan tentukan seberapa sering isinya akan diambil.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-1001893000-22342849965",
+      "P-1001893000-23851220047",
+      "P-1076838044-27142854195"
+    ],
+    "sections": [
+      {
+        "heading": "Ukur bukaan terendah",
+        "text": "Ukur dari lantai ke bagian ranjang yang paling rendah, termasuk palang dan kaki ranjang di jalur tarik. Jika ada karpet, gunakan permukaan karpet sebagai titik awal pengukuran."
+      },
+      {
+        "heading": "Pisahkan barang harian dan musiman",
+        "text": "Barang harian lebih mudah dijangkau di rak terbuka atau wadah dangkal. Simpan barang musiman di kotak tertutup dan beri label di bagian yang menghadap keluar. Sisakan ruang untuk menarik kotak tanpa memindahkan furnitur."
+      },
+      {
+        "heading": "Bandingkan bentuk penyimpanan",
+        "text": "Bandingkan kotak bawah tempat tidur, storage box lipat, dan rak dokumen sesuai barang yang perlu ditata. Untuk wadah bertumpuk, cek daya dukung dan petunjuk susun dari penjual."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "pilih-tas-harian",
+    "slug": "pilih-tas-harian",
+    "title": "Memilih tas untuk aktivitas harian",
+    "description": "Tentukan barang yang selalu dibawa dan periksa cara pakai yang paling nyaman untuk perjalananmu.",
+    "category": "fashion",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "bostanten-emma-bag",
+      "hody-ayana-bag"
+    ],
+    "sections": [
+      {
+        "heading": "Coba daftar bawaan satu hari",
+        "text": "Ukur dompet, gawai, botol, dan barang terbesar yang selalu kamu bawa. Bandingkan dengan ukuran bagian dalam dan lebar bukaan. Dimensi luar tas hanya membantu memperkirakan ruang."
+      },
+      {
+        "heading": "Periksa tali dan akses",
+        "text": "Cek apakah panjang tali bisa diatur sesuai tinggi badan dan apakah ada kantong yang mudah dijangkau. Pertimbangkan keamanan penutup saat naik transportasi umum dan ruang untuk barang yang perlu cepat dikeluarkan."
+      },
+      {
+        "heading": "Bandingkan Emma dan Ayana",
+        "text": "Keduanya tercatat sebagai tas berbahan kulit sintetis pada sumber katalog. Tinjau dimensi, kompartemen, warna, dan ketentuan pengembalian pada listing varian yang kamu pilih."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "cardigan-untuk-layering",
+    "slug": "cardigan-untuk-layering",
+    "title": "Memilih cardigan untuk layering",
+    "description": "Cocokkan ruang di bahu dan lengan dengan pakaian yang sudah ada di lemari.",
+    "category": "fashion",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "midun-asria-cardigan",
+      "alln-cardigan-rajut-totol"
+    ],
+    "sections": [
+      {
+        "heading": "Coba dengan atasan yang paling tebal",
+        "text": "Ukur atasan yang biasa dipakai sebagai lapisan dalam. Bandingkan lebar dada, bahu, dan lengan dengan tabel ukuran cardigan. Perhatikan apakah ukuran penjual mengacu ke pakaian atau ukuran tubuh."
+      },
+      {
+        "heading": "Tentukan proporsi dari pakaian yang sudah ada",
+        "text": "Coba lipat ujung atasan lama pada panjang cardigan yang diincar untuk memperkirakan jatuhnya. Jika cardigan akan dikancing, cek kelonggaran saat duduk dan mengangkat lengan."
+      },
+      {
+        "heading": "Cocokkan motif dan perawatan",
+        "text": "Asria menampilkan motif bunga dalam sumber, sedangkan ALLN menampilkan motif totol. Pertimbangkan perpaduan dengan bawahan polos dan cek instruksi cuci sebelum memilih rajutan."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopee-harian/blob/7c2ca95b0b1ca0747059d9ccecacdc1555ff44a5/src/data/products.ts"
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "dapur-ringkas",
+    "slug": "dapur-ringkas",
+    "title": "Dapur ringkas",
+    "description": "Pilihan alat ukur, talenan, dan stoples untuk meja dapur dengan ruang terbatas.",
+    "category": "home-living",
+    "type": "collection",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-285776524-9319757413",
+      "P-285776524-9611654445",
+      "P-369346857-8465804692",
+      "P-507937691-42705983156"
+    ],
+    "sections": [
+      {
+        "heading": "Kriteria pilihan",
+        "text": "Dahulukan peralatan yang menyelesaikan tugas berulang seperti menakar, memotong, dan menyimpan bumbu. Periksa ukuran dari listing agar alat muat di area kerja dan rak yang sudah ada."
+      },
+      {
+        "heading": "Mulai dari satu zona",
+        "text": "Letakkan wadah bumbu dekat area olah dan kosongkan satu bidang untuk talenan. Tambahkan gelas ukur jika resep harian membutuhkan takaran yang konsisten."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": [
+      "stoples-untuk-dapur",
+      "panduan-talenan",
+      "pilih-gelas-ukur"
+    ]
+  },
+  {
+    "id": "kamar-kos-lebih-rapi",
+    "slug": "kamar-kos-lebih-rapi",
+    "title": "Kamar kos lebih rapi",
+    "description": "Kotak simpan dan rak dokumen untuk memanfaatkan ruang di bawah ranjang atau di tepi meja.",
+    "category": "home-living",
+    "type": "collection",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-1001893000-22342849965",
+      "P-1001893000-23851220047",
+      "P-1076838044-27142854195"
+    ],
+    "sections": [
+      {
+        "heading": "Kriteria pilihan",
+        "text": "Pilih berdasarkan dimensi ruang dan frekuensi pemakaian. Rak terbuka membantu mengambil berkas secara rutin, sementara kotak di bawah ranjang cocok untuk simpanan yang sesekali diambil."
+      },
+      {
+        "heading": "Utamakan ukuran ruang",
+        "text": "Ukur bukaan sebelum memilih wadah. Pertimbangkan volume saat kotak penuh dan arah membukanya agar tetap bisa digunakan di ruang sempit."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": [
+      "pilih-kotak-penyimpanan"
+    ]
+  },
+  {
+    "id": "alat-bersih-bersih",
+    "slug": "alat-bersih-bersih",
+    "title": "Peralatan bersih-bersih",
+    "description": "Buat satu tempat simpan untuk alat yang sering dipakai membersihkan lantai, kamar mandi, dan meja.",
+    "category": "home-living",
+    "type": "collection",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-229515338-25258587453",
+      "P-697579966-41560757587",
+      "P-237489178-13235573862",
+      "P-773580897-25100926956"
+    ],
+    "sections": [
+      {
+        "heading": "Kriteria pilihan",
+        "text": "Pilih alat berdasarkan permukaan dan lokasi. Pisahkan lap dapur dari alat kamar mandi. Cek tempat menjemur, ruang gantung, dan ketersediaan kepala pengganti."
+      },
+      {
+        "heading": "Atur urutan pemakaian",
+        "text": "Mulai dari permukaan tinggi lalu bersihkan lantai terakhir. Simpan alat dalam keadaan kering sesuai arahan produk agar lebih mudah digunakan kembali."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": [
+      "pilih-pel-rumah"
+    ]
+  },
+  {
+    "id": "memilih-rak-panci",
+    "slug": "memilih-rak-panci",
+    "title": "Memilih rak panci untuk dapur kecil",
+    "description": "Ukur wajan terbesar dan ruang di dalam kabinet agar gagang serta tutup bisa diambil dengan mudah.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-183735737-18729874525",
+      "P-21738068-25602903412"
+    ],
+    "sections": [
+      {
+        "heading": "Ukur panci dengan gagang dan tutup terpasang",
+        "text": "Catat diameter panci, panjang total dengan gagang, dan tinggi hingga pegangan tutup. Ukur pula bukaan kabinet dari titik engsel yang paling menonjol. Coba sisakan ruang untuk mengangkat panci dari rak tanpa menggesek tingkat di atasnya."
+      },
+      {
+        "heading": "Tentukan barang yang perlu mudah diambil",
+        "text": "Tempatkan panci sehari-hari pada tingkat yang bisa dijangkau dengan satu tangan. Jika wajan besar jarang dipakai, pertimbangkan menyimpannya terpisah supaya ruang rak tetap berguna. Pastikan rak berdiri pada permukaan datar, lalu cocokkan berat panci dengan daya dukung yang dicantumkan penjual."
+      },
+      {
+        "heading": "Cek rak tiga tingkat dan rak WARS",
+        "text": "Bandingkan Rak Panci Susun 3 Tingkat dan WARS Rak Dapur Panci Wajan melalui listing masing-masing. Cari dimensi yang sudah termasuk kaki rak serta jarak antartingkat. Cermati juga foto varian untuk memahami arah pemasangan dan tempat gagang akan menonjol."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": [
+      "dapur-ringkas",
+      "pilih-kotak-penyimpanan"
+    ]
+  },
+  {
+    "id": "memilih-sikat-kamar-mandi",
+    "slug": "memilih-sikat-kamar-mandi",
+    "title": "Memilih sikat kamar mandi sesuai permukaan",
+    "description": "Sesuaikan lebar kepala, panjang gagang, dan alat yang dibutuhkan untuk sudut atau bidang lantai.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-697579966-41560757587",
+      "P-1236550443-24132062137"
+    ],
+    "sections": [
+      {
+        "heading": "Pisahkan bidang lebar dan sudut sempit",
+        "text": "Bidang lantai yang luas membutuhkan ruang untuk mengayunkan gagang. Di sudut dekat kloset atau saluran air, ukur celah yang harus dilewati kepala sikat. Sikat yang cocok untuk lantai utama bisa terlalu lebar untuk mencapai sudut tersebut."
+      },
+      {
+        "heading": "Periksa bulu sikat dan gagang",
+        "text": "Ikuti petunjuk perawatan permukaan kamar mandi sebelum memilih bulu keras atau lembut. Coba gerakan menyikat dengan gagang yang sudah ada untuk memperkirakan panjang yang bisa dipakai tanpa membungkuk berlebihan. Periksa tempat meniriskan dan menyimpan alat dalam keadaan kering."
+      },
+      {
+        "heading": "Bandingkan fungsi sikat dan wiper",
+        "text": "Lihat foto komponen pada ZOLELE C4 2in1 dan freemir 3in1 + Wiper. Cek fungsi apa saja yang termasuk pada varian tersebut, apakah kepala bisa dilepas, dan apakah ada bagian pengganti. Jika sudut kecil adalah prioritas, bandingkan dimensi kepala sebelum memilih berdasarkan jumlah fungsi."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": [
+      "alat-bersih-bersih",
+      "pilih-pel-rumah"
+    ]
+  },
+  {
+    "id": "memilih-organizer-dokumen",
+    "slug": "memilih-organizer-dokumen",
+    "title": "Memilih organizer untuk dokumen A4",
+    "description": "Pilah berkas yang sering dibuka, dokumen yang diarsipkan, dan kertas yang perlu dibawa keluar.",
+    "category": "home-living",
+    "type": "guide",
+    "author": "Redaksi Harian",
+    "publishedAt": "2026-12-11",
+    "status": "published",
+    "productIds": [
+      "P-1076838044-27142854195",
+      "P-513462614-41473451579",
+      "P-748840701-43267048982"
+    ],
+    "sections": [
+      {
+        "heading": "Pilah berkas berdasarkan frekuensi",
+        "text": "Mulai dengan tiga kelompok: dokumen yang diproses minggu ini, arsip yang perlu disimpan, dan berkas yang rutin dibawa. Gunakan tempat yang mudah dijangkau untuk kelompok pertama dan beri label pada kelompok arsip supaya mudah diambil saat dibutuhkan."
+      },
+      {
+        "heading": "Bandingkan ukuran luar dan ukuran dalam",
+        "text": "Kertas A4 berukuran 210 × 297 mm. Jika dokumen masuk ke map atau selongsong pelindung, ukur bentuk yang sudah dibungkus karena ukurannya lebih besar. Cek kedalaman rak meja, lebar bukaan, dan kapasitas saat isi bertambah."
+      },
+      {
+        "heading": "Pilih bentuk sesuai alur pemakaian",
+        "text": "Rak dokumen FIVEVOO dapat dipertimbangkan untuk akses di meja. Untuk berkas yang perlu dipisah atau dibawa, cek konfigurasi VOOVA Map Folder dan dimensi dalam VOOVA Tas Dokumen A4 di listing masing-masing. Cocokkan bentuk dengan rutinitas penyimpanan dan jumlah berkas."
+      }
+    ],
+    "evidence": [
+      "https://github.com/kianlabs/shopeeharian/blob/d01e7c9eef53aa6b8090bc83565024287b4c90fc/data/products.json"
+    ],
+    "relatedIds": [
+      "kamar-kos-lebih-rapi",
+      "pilih-kotak-penyimpanan"
+    ]
+  }
+]

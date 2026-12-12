@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://kianlabs.github.io/shopee-harian/home-living/",
+      "statusCode": 301
+    },
+    {
+      "source": "/dapur",
+      "destination": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=dapur",
+      "statusCode": 301
+    },
+    {
+      "source": "/organizer",
+      "destination": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=organizer",
+      "statusCode": 301
+    },
+    {
+      "source": "/kebersihan",
+      "destination": "https://kianlabs.github.io/shopee-harian/search/?category=home-living&type=product&sub=kebersihan",
+      "statusCode": 301
+    }
+  ]
+}

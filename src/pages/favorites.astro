@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ProductCard from '../components/ProductCard.astro';
+import EditorialCard from '../components/EditorialCard.astro';
+import { products, entries } from '../domain/site';
+import { withBase } from '../utils/paths';
+---
+<BaseLayout title="Favorit" description="Buka kembali produk, lookbook, dan koleksi yang kamu simpan di perangkat ini." pageType="favorites" noindex>
+  <div class="wrap page">
+    <Breadcrumbs items={[{label:'Favorit'}]} />
+    <div class="page-lead"><h1>Favoritmu.</h1><p>Produk, lookbook, dan koleksi yang disimpan di browser ini.</p></div>
+    <div class="empty" data-favorites-empty>
+      <p>Belum ada favorit. Simpan pilihan dari katalog atau editorial Harian.</p>
+      <a href={withBase('/search/')}>Jelajahi katalog</a>
+    </div>
+    <section class="favorites-section" data-saved-group hidden><h2>Produk</h2><div class="grid four">
+      {products.map((product) => <div data-saved-id={product.id} hidden><ProductCard product={product} /></div>)}
+    </div></section>
+    <section class="favorites-section" data-saved-group hidden><h2>Lookbook & koleksi</h2><div class="grid">
+      {entries.filter(({type}) => ['lookbook','collection'].includes(type)).map((entry) =>
+        <div data-saved-id={entry.id} hidden><EditorialCard entry={entry} /></div>)}
+    </div></section>
+    <noscript><p>Aktifkan JavaScript untuk melihat favorit.</p></noscript>
+  </div>
+  <script>
+    import { getFavorites } from '../client/state';
+    const empty = document.querySelector<HTMLElement>('[data-favorites-empty]')!;
+    const groups = document.querySelectorAll<HTMLElement>('[data-saved-group]');
+    function render() {
+      const favorites = new Set(getFavorites());
+      let count = 0;
+      for (const group of groups) {
+        let shown = 0;
+        for (const item of group.querySelectorAll<HTMLElement>('[data-saved-id]')) {
+          item.hidden = !favorites.has(item.dataset.savedId ?? '');
+          if (!item.hidden) shown++;
+        }
+        group.hidden = !shown;
+        count += shown;
+      }
+      empty.hidden = Boolean(count);
+    }
+    document.addEventListener('harian:state', render);
+    render();
+  </script>
+</BaseLayout>

@@ -1,0 +1,7 @@
+---
+const { title, label, href, columns = '', id } = Astro.props;
+---
+<section class="wrap section" id={id}>
+  <div class="section-head"><h2>{title}</h2>{href && <a href={href}>{label}</a>}</div>
+  <div class={`grid ${columns}`}><slot /></div>
+</section>

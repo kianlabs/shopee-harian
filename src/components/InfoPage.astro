@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+}
+const { title, description, noindex } = Astro.props;
+---
+<BaseLayout title={title} description={description} noindex={noindex}>
+  <div class="wrap page">
+    <Breadcrumbs items={[{label:title}]} />
+    <div class="page-lead"><h1>{title}</h1><p>{description}</p></div>
+    <div class="article-body"><slot /></div>
+  </div>
+</BaseLayout>

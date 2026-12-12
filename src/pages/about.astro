@@ -1,71 +1,16 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import Breadcrumbs from '../components/Breadcrumbs.astro';
+import InfoPage from '../components/InfoPage.astro';
+import Disclosure from '../components/Disclosure.astro';
 import { withBase } from '../utils/paths';
 ---
-
-<BaseLayout
-  title="Tentang Shopee Harian (@shopee_harian) | Lookbook Outfit Wanita"
-  description="Kenali Shopee Harian, editorial lookbook Shop the Look untuk inspirasi outfit perempuan Indonesia dengan kurasi produk Shopee terpercaya."
->
-  <article class="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
-    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Tentang' }]} />
-
-    <h1 class="text-3xl sm:text-4xl font-extrabold text-ink tracking-tight mb-6">
-      Tentang Shopee Harian
-    </h1>
-
-    <div class="space-y-5 text-base text-ink leading-relaxed">
-      <p>
-        <strong>Shopee Harian</strong> (<code>@shopee_harian</code>) adalah editorial lookbook
-        berkonsep <em>Shop the Look</em> yang dibuat khusus untuk membantu perempuan Indonesia
-        menemukan inspirasi outfit harian secara cepat dan praktis — mulai dari gamis kondangan,
-        atasan casual, blouse kantor ala Korean style, hingga tas wanita minimalis.
-      </p>
-
-      <h2 class="text-xl font-bold text-ink pt-3">Misi Kurasi Kami</h2>
-      <p class="text-muted">
-        Mencari pakaian yang tepat di marketplace sering kali memakan waktu karena pilihan yang
-        terlalu banyak. Shopee Harian menyaring produk dari toko Shopee bereputasi baik,
-        memperhatikan penilaian pembeli, kesesuaian bahan, serta kemudahan padu padan untuk dipakai
-        sehari-hari.
-      </p>
-
-      <h2 class="text-xl font-bold text-ink pt-3">Bukan Toko Online</h2>
-      <p class="text-muted">
-        Shopee Harian <strong>bukan toko online</strong> dan tidak memproses transaksi, pembayaran,
-        maupun pengiriman barang. Situs ini berperan sebagai panduan lookbook dan kurasi produk
-        pilihan dari Shopee. Setiap tombol <strong>Cek Harga di Shopee</strong> akan mengarahkan
-        kamu
-        langsung ke halaman produk resmi di Shopee Indonesia agar kamu bisa melihat ukuran, varian
-        warna, ulasan terbaru, dan menyelesaikan transaksi dengan aman di aplikasi atau situs
-        Shopee.
-      </p>
-
-      <h2 class="text-xl font-bold text-ink pt-3">Transparansi Visual AI</h2>
-      <p class="text-muted">
-        Sebagian foto lookbook try-on di situs ini menggunakan visual model AI untuk membantu
-        menggambarkan jatuhan pakaian pada tubuh. Setiap gambar yang dimodifikasi atau dibuat
-        dengan bantuan AI selalu diberi label <strong>AI modified</strong> di sudut foto.
-      </p>
-
-      <h2 class="text-xl font-bold text-ink pt-3">Ikuti Inspirasi Terbaru</h2>
-      <p class="text-muted">
-        Simpan ide outfit favoritmu melalui akun Pinterest resmi kami di{' '}
-        <a
-          href="https://www.pinterest.com/215kyan/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-ink font-semibold underline"
-        >
-          @215kyan
-        </a>{' '}
-        atau jelajahi langsung{' '}
-        <a href={withBase('/#outfit-terbaru')} class="text-ink font-semibold underline">
-          koleksi outfit terbaru
-        </a>
-        .
-      </p>
-    </div>
-  </article>
-</BaseLayout>
+<InfoPage title="Tentang Harian" description="Harian adalah situs editorial independen untuk memilih perlengkapan rumah dan menemukan inspirasi gaya sehari-hari.">
+  <h2>Metode kurasi</h2>
+  <p>Kami menyusun pilihan berdasarkan kebutuhan, seperti menata dapur kecil atau mencari tas harian. Panduan menjelaskan hal yang bisa kamu cek sendiri sebelum membeli, termasuk dimensi, cara perawatan, dan varian.</p>
+  <p>Informasi produk berasal dari katalog sumber dan halaman penjual. Harga yang ditampilkan adalah harga referensi sesuai catatan sumber. Pilihan bisa berubah saat katalog diperbarui.</p>
+  <h2>Visual lookbook</h2>
+  <p>Lookbook menunjukkan gagasan padu padan. Gambar berlabel Ilustrasi AI dibuat atau diolah dengan bantuan AI. Cek foto dan detail varian di halaman produk Shopee sebelum memilih ukuran, warna, atau bahan.</p>
+  <h2>Tautan affiliate</h2>
+  <Disclosure />
+  <p>Pesanan, pembayaran, pengiriman, dan pengembalian ditangani melalui Shopee dan penjual.</p>
+  <p><a href={withBase('/disclosure/')}>Baca pengungkapan affiliate</a></p>
+</InfoPage>

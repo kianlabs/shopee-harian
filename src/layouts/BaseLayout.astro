@@ -2,79 +2,47 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { brand } from '../config/brand.mjs';
 import { toAbsoluteUrl, withBase } from '../utils/paths';
 
 interface Props {
-  title: string;
-  description: string;
-  ogImage?: string;
-  ogType?: 'website' | 'article';
-  canonicalPath?: string;
-  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
+  title: string; description: string; ogImage?: string; ogType?: string; noindex?: boolean;
+  pageType?: string; category?: string; productId?: string; contentId?: string;
+  jsonLd?: Record<string, unknown>;
 }
-
-const {
-  title,
-  description,
-  ogImage = '/images/lookbook/dress-kondangan-elegan-emma-bag.jpg',
-  ogType = 'website',
-  canonicalPath,
-  jsonLd,
-} = Astro.props;
-
-const currentPath = canonicalPath ?? Astro.url.pathname;
-const canonicalUrl = toAbsoluteUrl(currentPath, Astro.site);
-const fullOgImage = toAbsoluteUrl(ogImage, Astro.site);
-const faviconHref = withBase('/favicon.svg');
+const {title,description,ogImage,ogType='website',noindex,pageType,category,productId,contentId,jsonLd} = Astro.props;
+const canonical = toAbsoluteUrl(Astro.url.pathname.endsWith('/404/') ? '/404.html' : Astro.url.pathname, Astro.site);
+const pageTitle = title + ' | ' + brand.name;
 ---
-
 <!doctype html>
 <html lang="id">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
+    <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonicalUrl} />
-    <link rel="icon" type="image/svg+xml" href={faviconHref} />
-    <meta name="p:domain_verify" content="ed3ccd13382bc3ba488963a2031d9a45" />
-
-    <meta property="og:site_name" content="Shopee Harian" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={withBase(brand.mark)} />
+    <meta name="p:domain_verify" content={brand.pinterestVerification} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:site_name" content={brand.name} />
     <meta property="og:locale" content="id_ID" />
     <meta property="og:type" content={ogType} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:image" content={fullOgImage} />
-    <meta property="og:image:width" content="1000" />
-    <meta property="og:image:height" content="1500" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={fullOgImage} />
-
-    {
-      jsonLd && (
-        <script
-          is:inline
-          type="application/ld+json"
-          set:html={JSON.stringify(jsonLd)}
-        />
-      )
-    }
+    <meta property="og:url" content={canonical} />
+    {ogImage && <meta property="og:image" content={toAbsoluteUrl(ogImage, Astro.site)} />}
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
   </head>
-  <body class="min-h-screen flex flex-col bg-white text-ink antialiased">
-    <a
-      href="#main-content"
-      class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-ink focus:text-white focus:px-4 focus:py-2 focus:rounded"
-    >
-      Lewati ke konten utama
-    </a>
+  <body data-page-type={pageType ?? 'page'} data-category={category} data-product-id={productId} data-content-id={contentId}>
+    <a class="skip" href="#main-content">Lewati ke konten utama</a>
     <Header />
-    <main id="main-content" class="flex-1 w-full">
-      <slot />
-    </main>
+    <main id="main-content" tabindex="-1"><slot /></main>
     <Footer />
+    <div class="visually-hidden" id="interaction-status" role="status"></div>
+    <aside class="compare-tray" hidden><span data-compare-count></span><a href={withBase('/compare/')}>Buka perbandingan</a></aside>
+    <script>
+      import '../client/site';
+    </script>
   </body>
 </html>
